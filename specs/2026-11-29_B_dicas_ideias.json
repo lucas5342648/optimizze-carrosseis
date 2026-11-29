@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D09",
+ "titulo_post": "5 dicas pra nunca mais ficar sem ideia de vídeo no TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1731459249637131912.jpg",
+     "assets/produtos/1735136884397016901.jpg",
+     "assets/produtos/1736676764978611475.jpg",
+     "assets/produtos/1732557589119469391.jpg"
+    ],
+    "cor": "#efe6df"
+   },
+   "titulo": "5 dicas pra nunca mais ficar sem ideia de vídeo no TikTok Shop!!",
+   "sub": "(salva pra quando travar)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738413830261212436.jpg"
+   },
+   "titulo": "1) Veja os vídeos que mais venderam ontem",
+   "sub": "(a ideia já está pronta, só falta a sua versão)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734909824886146496.jpg"
+   },
+   "titulo": "2) Mude o contexto: casa, trabalho, viagem",
+   "sub": "(o mesmo produto rende vários vídeos)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-11-29_sutia/s5.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Peça 3 variações de um vídeo que já vendeu",
+   "sub": "(esse app me devolve uma fiel, uma de contexto e uma criativa)",
+   "y": 0.52
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731459249637131912.jpg"
+   },
+   "titulo": "4) Responda comentários com vídeo",
+   "sub": "(a dúvida de um é a dúvida de muitos)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736333102599603475.jpg"
+   },
+   "titulo": "5) Grave reação: antes x depois de usar",
+   "sub": "(é simples e prende)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra nunca mais ficar sem ideia de vídeo no TikTok Shop 💡\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
