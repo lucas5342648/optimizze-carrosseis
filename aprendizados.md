@@ -1,5 +1,11 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-11-29
+- Sem viral (mediana dos últimos 10 fechados = 51,5 views; teto 3x ≈ 155; nenhum perto de 2.000). Segue a estratégia 5 dicas + video_tela.
+- 1º dia das dicas (28/11, parcial, 13–19h no ar): D04 gancho 60 views, 2 saves, 7,8% de completion (a maior completion desde outubro); D01 começando 61 views; D08 vídeo com IA 42 / 1 save. As 3 já passam da mediana dos posts fechados (51,5) em menos de 1 dia. Vídeo martelete (G5) 47 / 1 save em ~11h.
+- Fechados: raio-X GTA subiu pra 92 views (melhor do rodízio); video_tela macacão 82 / 1 follow, pistola 72; vídeo bermuda (G4) só 53; premium bold 50 e dicas_produto (formato antigo) 45. Por formato (fechados): video_tela mediana 72 (3 posts), premium ~45 nos últimos 3.
+- Hipótese: o carrossel "5 dicas" segura mais (completion 3–8% × 1,5–2% do premium); saves por post ainda baixos (0–2). Julgar amanhã com 24h+. Hoje: D05 sem aparecer (12h), D09 ideias (17h), video_tela kit de sutiãs G6 (19h), D10 sem cara de anúncio (21h).
+
 ## 2026-11-28
 - Sem viral (mediana dos últimos 10 fechados ≈ 72 views; teto 3x ≈ 216; nenhum perto de 2.000). Começa a estratégia "5 dicas" (3 carrosséis) + video_tela.
 - video_tela é o melhor formato da semana: 26/11 macacão (G3) 80 views, 3 likes, 1 save, 1 follow, 4,2% de completion; pistola fechou 72 / 1 save / 3,8%. Premium fechou fraco: árvore 43, bold 50 (~20h), air fryer 27. Raio-X GTA 77 / 4,4%.
