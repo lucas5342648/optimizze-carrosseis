@@ -1,5 +1,12 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-11-30
+- Sem viral (mediana dos últimos 10 fechados = 66 views; teto 3x ≈ 198; nenhum perto de 2.000). Segue a estratégia 5 dicas + video_tela.
+- 1º dia das dicas FECHADO (28/11, 24h+): D01 começando 81 views (o melhor post desde 25/11), D04 gancho 67 / 2 saves / 7,1% de completion, D08 vídeo com IA 65 / 1 save / 3,6%. Mediana das 3 dicas = 67 × 50 dos 3 últimos premium: as dicas já passam o formato antigo, sem explodir. Vídeo martelete (G5) 71 / 1 save / 1 comment.
+- Por formato (fechados): dicas (5 dicas) mediana 67 (3 posts); video_tela mediana 71,5 (G1 72, G3 83, G4 53, G5 71). Os dois empatados; saves seguem baixos (0–2 por post).
+- 29/11 parcial (<20h): D05 sem aparecer 45, D09 ideias só 29 (postado 19h), vídeo sutiãs (G6) 52 em ~7h. Hipótese: tema amplo de iniciante (D01 "começando") puxa mais que tema técnico; hoje o 12h é D07 "se começasse do zero" pra testar.
+- Hoje: 12h D07 do zero (print s2), 17h D02 vários vídeos por dia (s4), 19h video_tela coturno (G7, R$ 115 mil, calçados), 21h D11 NOVO "prender até o final" (retenção, s6 dicas de gravação). Obs.: criei sem querer um rascunho VAZIO no Zernio (6b0d5d35c25f90cf90289159, sem conta/mídia, não vai pro TikTok); a exclusão foi bloqueada aqui.
+
 ## 2026-11-29
 - Sem viral (mediana dos últimos 10 fechados = 51,5 views; teto 3x ≈ 155; nenhum perto de 2.000). Segue a estratégia 5 dicas + video_tela.
 - 1º dia das dicas (28/11, parcial, 13–19h no ar): D04 gancho 60 views, 2 saves, 7,8% de completion (a maior completion desde outubro); D01 começando 61 views; D08 vídeo com IA 42 / 1 save. As 3 já passam da mediana dos posts fechados (51,5) em menos de 1 dia. Vídeo martelete (G5) 47 / 1 save em ~11h.
