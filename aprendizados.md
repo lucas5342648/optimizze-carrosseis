@@ -1,5 +1,12 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-01
+- Sem viral (mediana dos últimos 10 fechados = 61,5 views; teto 3x ≈ 185; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- 29/11 fechado: D05 sem aparecer 56 views / 10,5% de completion (a maior completion da rotina), D09 ideias 40 / 1 save (pior do dia); vídeo sutiãs (G6) 78. D10 (29/11 21h) e os 4 de 30/11 (exceto D02) ainda não aparecem no analytics do Zernio.
+- 30/11 parcial (~16h): D02 vários vídeos por dia 65 views, 1 share, 1 save, 8,8% de completion.
+- Por formato (fechados desde 24/11): dicas mediana 61,5 (6 posts: 81, 73, 67, 56, 48, 40); video_tela mediana 72 (5 posts: 84, 78, 72, 72, 53). O vídeo segue um pouco à frente em views; as dicas seguram mais (completion 4–10% × 1–4%). Saves continuam baixos nos dois (0–2).
+- Hipótese: temas amplos/de iniciante (D01 81, D08 73) passam os técnicos (D09 40). Hoje: 12h D03 escolher produto (s2), 17h D06 postar todo dia (s4), 19h video_tela robô aspirador (G8, R$ 104 mil, casa), 21h D12 NOVO "escrever a fala" (s5, V3).
+
 ## 2026-11-30
 - Sem viral (mediana dos últimos 10 fechados = 66 views; teto 3x ≈ 198; nenhum perto de 2.000). Segue a estratégia 5 dicas + video_tela.
 - 1º dia das dicas FECHADO (28/11, 24h+): D01 começando 81 views (o melhor post desde 25/11), D04 gancho 67 / 2 saves / 7,1% de completion, D08 vídeo com IA 65 / 1 save / 3,6%. Mediana das 3 dicas = 67 × 50 dos 3 últimos premium: as dicas já passam o formato antigo, sem explodir. Vídeo martelete (G5) 71 / 1 save / 1 comment.

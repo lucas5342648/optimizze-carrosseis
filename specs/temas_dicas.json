@@ -308,6 +308,34 @@
      "sub": "(dá motivo pra assistir até o final)"
     }
    ]
+  },
+  {
+   "id": "D12",
+   "titulo": "5 dicas pra escrever a fala do seu vídeo de TikTok Shop",
+   "sub": "(pra não travar na frente da câmera)",
+   "print3": "s5",
+   "dicas": [
+    {
+     "titulo": "Escreva do jeito que você fala, não como anúncio",
+     "sub": "(frases curtas, como numa conversa)"
+    },
+    {
+     "titulo": "Uma ideia por frase",
+     "sub": "(se precisa respirar no meio, a frase tá longa)"
+    },
+    {
+     "titulo": "Parta da fala de um vídeo que já vendeu",
+     "sub": "(esse app reescreve ela em versões novas, cena por cena)"
+    },
+    {
+     "titulo": "Fale do problema antes do produto",
+     "sub": "(a pessoa precisa se ver no vídeo)"
+    },
+    {
+     "titulo": "Leia em voz alta antes de gravar",
+     "sub": "(o que trava na leitura trava no vídeo)"
+    }
+   ]
   }
  ]
 }

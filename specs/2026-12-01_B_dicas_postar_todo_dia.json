@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D06",
+ "titulo_post": "5 hacks pra postar todo dia no TikTok Shop sem travar",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1731428535156966971.jpg",
+     "assets/produtos/1733909872787096580.jpg",
+     "assets/produtos/1734131787988436616.jpg",
+     "assets/produtos/1734592296090895958.jpg"
+    ],
+    "cor": "#efe6df"
+   },
+   "titulo": "5 hacks pra postar todo dia no TikTok Shop sem travar!!",
+   "sub": "(de quem já ficou dias sem saber o que postar)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734953448383087891.jpg"
+   },
+   "titulo": "1) Tenha uma lista de produtos pra semana inteira",
+   "sub": "(decidir o que gravar na hora é o que trava)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731665066105865445.jpg"
+   },
+   "titulo": "2) Grave em lote e agende",
+   "sub": "(1 dia de gravação, 7 dias de post)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-01_robo/s4.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Quando faltar ideia, parta de um vídeo que já vendeu",
+   "sub": "(esse app transforma ele em 3 vídeos novos)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732573219489089229.jpg"
+   },
+   "titulo": "4) Reaproveite: mesmo produto, gancho novo",
+   "sub": "(ninguém lembra do vídeo de ontem)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733570427443447182.jpg"
+   },
+   "titulo": "5) Feito é melhor que perfeito",
+   "sub": "(o vídeo que não foi postado não vende)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 hacks pra postar todo dia no TikTok Shop sem travar 📅\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
