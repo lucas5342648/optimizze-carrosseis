@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-02
+- Sem viral (mediana dos últimos 10 fechados = 69,5 views; teto 3x ≈ 208; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Melhor recente: D02 "vários vídeos por dia" (30/11 17h) fechou 100 views, 2 likes, 1 share, 1 save, 9,5% de completion: o 1º post a bater 100 desde 22/11. D08 vídeo com IA subiu pra 87 / 2 saves; D01 82. Pior: D09 ideias 49.
+- Por formato (fechados desde 28/11): dicas mediana 74,5 (6 posts: 100, 87, 82, 67, 61, 49) × video_tela 72 (5 posts: 84, 78, 72, 72, 53). As dicas passaram o vídeo em views e seguram bem mais (completion 5–10% × 0–4%). Saves seguem 0–2.
+- 01/12 parcial (13–18h): D03 escolher produto 59, D12 fala 46 / 1 save / 4,9%, vídeo robô (G8) 53 / 1 save. D10, D07, D11, D06 e o vídeo do coturno (G7) não aparecem no analytics: o Lucas provavelmente não postou esses rascunhos (os do 12h/21h de 30/11 e o de 17h de 01/12).
+- Os 12 temas do banco já foram usados nos últimos 10 dias e os 8 ganchos em 14 dias: criei D13 fim de ano/presentes, D14 não perder tempo no começo, D15 só com o celular e o gancho G9 "Do zero ao vídeo pronto". Hipótese: temas práticos e de rotina (D02, D08, D01) puxam mais; D13 testa o assunto sazonal (Natal).
+- Hoje: 12h D14 (s4, V1), 17h D13 (s2, lista), 19h video_tela calça alfaiataria (G9, R$ 267 mil, moda), 21h D15 (s6, dicas de gravação). Obs.: de novo criei sem querer um rascunho VAZIO no Zernio (6b100081c85882dba193c830, sem conta/mídia, não vai pro TikTok); a exclusão foi bloqueada aqui.
+
 ## 2026-12-01
 - Sem viral (mediana dos últimos 10 fechados = 61,5 views; teto 3x ≈ 185; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - 29/11 fechado: D05 sem aparecer 56 views / 10,5% de completion (a maior completion da rotina), D09 ideias 40 / 1 save (pior do dia); vídeo sutiãs (G6) 78. D10 (29/11 21h) e os 4 de 30/11 (exceto D02) ainda não aparecem no analytics do Zernio.
