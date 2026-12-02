@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D15",
+ "titulo_post": "5 dicas pra fazer vídeo de TikTok Shop só com o celular",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1736085571424584972.jpg",
+     "assets/produtos/1735570961602217680.jpg",
+     "assets/produtos/1732573219489089229.jpg",
+     "assets/produtos/1738147236633347198.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra fazer vídeo de TikTok Shop só com o celular!!",
+   "sub": "(sem gastar com equipamento)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737811812863608396.jpg"
+   },
+   "titulo": "1) Grave perto de uma janela",
+   "sub": "(luz natural resolve quase tudo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733383898298418670.jpg"
+   },
+   "titulo": "2) Limpe a lente antes de gravar",
+   "sub": "(parece bobo, mas muda a imagem)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-02_calca/s6.jpg",
+    "brilho": 0.45,
+    "y": 0
+   },
+   "titulo": "3) Saiba como gravar cada cena antes do REC",
+   "sub": "(esse app te dá as dicas de gravação de cada vídeo)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734248916088358216.jpg"
+   },
+   "titulo": "4) Use o microfone do fone de ouvido",
+   "sub": "(o som fica bem mais limpo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737294291945882795.jpg"
+   },
+   "titulo": "5) Grave na vertical e perto do produto",
+   "sub": "(o detalhe chama mais atenção que o plano aberto)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra fazer vídeo de TikTok Shop só com o celular 📱\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

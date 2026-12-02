@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D14",
+ "titulo_post": "5 dicas pra afiliados de TikTok Shop não perderem tempo no começo",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733383898298418670.jpg",
+     "assets/produtos/1737811812863608396.jpg",
+     "assets/produtos/1734730668600297006.jpg",
+     "assets/produtos/1734248916088358216.jpg"
+    ],
+    "cor": "#efe6df"
+   },
+   "titulo": "5 dicas pra afiliados de TikTok Shop não perderem tempo no começo!!",
+   "sub": "(o que eu cortaria logo de cara)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738147236633347198.jpg"
+   },
+   "titulo": "1) Não espere o vídeo perfeito pra postar",
+   "sub": "(o primeiro sempre sai meio ruim, e tá tudo bem)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733954394573079604.jpg"
+   },
+   "titulo": "2) Escolha um nicho e fique nele por um tempo",
+   "sub": "(fica mais fácil fazer vídeos em sequência)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-02_calca/s4.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Não comece do zero: parta de um vídeo que já vendeu",
+   "sub": "(esse app cria versões novas na mesma estrutura, cena por cena)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737294291945882795.jpg"
+   },
+   "titulo": "4) Teste mais de um gancho pro mesmo produto",
+   "sub": "(o começo do vídeo muda tudo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732573219489089229.jpg"
+   },
+   "titulo": "5) Olhe os números dos seus vídeos toda semana",
+   "sub": "(repita o que segurou as pessoas)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados de TikTok Shop não perderem tempo no começo ⏱️\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

@@ -336,6 +336,90 @@
      "sub": "(o que trava na leitura trava no vídeo)"
     }
    ]
+  },
+  {
+   "id": "D13",
+   "titulo": "5 dicas pra aproveitar o fim de ano no TikTok Shop",
+   "sub": "(a época dos presentes já começou)",
+   "print3": "s2",
+   "dicas": [
+    {
+     "titulo": "Divulgue produtos que viram presente",
+     "sub": "(em dezembro a pessoa compra pensando em alguém)"
+    },
+    {
+     "titulo": "Comece a postar antes da correria",
+     "sub": "(o vídeo precisa de tempo pra rodar até o Natal)"
+    },
+    {
+     "titulo": "Veja o que já tá vendendo essa semana",
+     "sub": "(esse app mostra os vídeos que mais vendem agora)"
+    },
+    {
+     "titulo": "Mostre o produto como presente",
+     "sub": "(embrulhado, na caixa, sendo entregue)"
+    },
+    {
+     "titulo": "Fale do prazo de entrega",
+     "sub": "(chegar antes do Natal pesa na decisão)"
+    }
+   ]
+  },
+  {
+   "id": "D14",
+   "titulo": "5 dicas pra afiliados de TikTok Shop não perderem tempo no começo",
+   "sub": "(o que eu cortaria logo de cara)",
+   "print3": "s4",
+   "dicas": [
+    {
+     "titulo": "Não espere o vídeo perfeito pra postar",
+     "sub": "(o primeiro sempre sai meio ruim, e tá tudo bem)"
+    },
+    {
+     "titulo": "Escolha um nicho e fique nele por um tempo",
+     "sub": "(fica mais fácil fazer vídeos em sequência)"
+    },
+    {
+     "titulo": "Não comece do zero: parta de um vídeo que já vendeu",
+     "sub": "(esse app cria versões novas na mesma estrutura, cena por cena)"
+    },
+    {
+     "titulo": "Teste mais de um gancho pro mesmo produto",
+     "sub": "(o começo do vídeo muda tudo)"
+    },
+    {
+     "titulo": "Olhe os números dos seus vídeos toda semana",
+     "sub": "(repita o que segurou as pessoas)"
+    }
+   ]
+  },
+  {
+   "id": "D15",
+   "titulo": "5 dicas pra fazer vídeo de TikTok Shop só com o celular",
+   "sub": "(sem gastar com equipamento)",
+   "print3": "s6",
+   "dicas": [
+    {
+     "titulo": "Grave perto de uma janela",
+     "sub": "(luz natural resolve quase tudo)"
+    },
+    {
+     "titulo": "Limpe a lente antes de gravar",
+     "sub": "(parece bobo, mas muda a imagem)"
+    },
+    {
+     "titulo": "Saiba como gravar cada cena antes do REC",
+     "sub": "(esse app te dá as dicas de gravação de cada vídeo)"
+    },
+    {
+     "titulo": "Use o microfone do fone de ouvido",
+     "sub": "(o som fica bem mais limpo)"
+    },
+    {
+     "titulo": "Grave na vertical e perto do produto",
+     "sub": "(o detalhe chama mais atenção que o plano aberto)"
+    }
+   ]
   }
  ]
 }
