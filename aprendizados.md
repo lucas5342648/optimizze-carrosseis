@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-03
+- Sem viral (mediana dos últimos 10 fechados = 75,5 views; teto 3x ≈ 227; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Melhor recente: D02 "vários vídeos por dia" (30/11 17h) subiu pra 109 views, 1 share, 1 save, 8,8% de completion; D08 vídeo com IA 91 / 2 saves. Pior: D09 ideias 49. 01/12 fechou: vídeo robô (G8) 87 / 2 saves / 1 comment (melhor video_tela até agora), D12 fala 79 / 1 save, D03 escolher produto 71.
+- Por formato (fechados desde 28/11): dicas mediana 75 (8 posts: 109, 91, 82, 79, 71, 67, 62, 49; 6 saves no total) × video_tela 79 (3 posts com 24h+: 87, 79, 72; 3 saves). Empate técnico; as dicas seguem com completion maior (5–9% × 0–4%).
+- 02/12 parcial (<15h): D14 não perder tempo 30 / 5,9%, vídeo calça (G9) 50 / 1 save, D13 fim de ano só 22 em ~15h: o tema sazonal começou fraco (hipótese: Natal/presentes não é dor do afiliado). D15 ainda não aparece no analytics.
+- Os 15 temas e os 9 ganchos já foram usados no período sem repetição: criei D16 estudar os vídeos que vendem, D17 reaproveitar um vídeo que deu certo, D18 IA sem parecer robô (afiliado no título) e o gancho G10 "Não sabe o que gravar pro TikTok Shop? Faz assim, com IA" (gancho de dor, testa se pergunta direta puxa mais que "como criar").
+- Hoje: 12h D16 (s2, lista), 17h D17 (s5, V3), 19h video_tela tênis de treino (G10, R$ 112 mil, esporte), 21h D18 (s7_prompts). Sem rascunho vazio desta vez (criação direta pelo posts_create_post com idempotency_key).
+
 ## 2026-12-02
 - Sem viral (mediana dos últimos 10 fechados = 69,5 views; teto 3x ≈ 208; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Melhor recente: D02 "vários vídeos por dia" (30/11 17h) fechou 100 views, 2 likes, 1 share, 1 save, 9,5% de completion: o 1º post a bater 100 desde 22/11. D08 vídeo com IA subiu pra 87 / 2 saves; D01 82. Pior: D09 ideias 49.
