@@ -420,6 +420,90 @@
      "sub": "(o detalhe chama mais atenção que o plano aberto)"
     }
    ]
+  },
+  {
+   "id": "D16",
+   "titulo": "5 dicas pra estudar os vídeos que já vendem no TikTok Shop",
+   "sub": "(e parar de chutar o que gravar)",
+   "print3": "s2",
+   "dicas": [
+    {
+     "titulo": "Olhe os 3 primeiros segundos",
+     "sub": "(é ali que o vídeo segura ou perde a pessoa)"
+    },
+    {
+     "titulo": "Repare como o produto aparece",
+     "sub": "(na mão, em uso, de perto ou no corpo)"
+    },
+    {
+     "titulo": "Veja os que mais vendem num lugar só",
+     "sub": "(esse app junta os vídeos que mais vendem na semana)"
+    },
+    {
+     "titulo": "Anote a ordem da fala",
+     "sub": "(problema, produto, detalhe, chamada)"
+    },
+    {
+     "titulo": "Pegue a estrutura, não o vídeo",
+     "sub": "(troque a fala, o cenário e o seu jeito de mostrar)"
+    }
+   ]
+  },
+  {
+   "id": "D17",
+   "titulo": "5 dicas pra reaproveitar um vídeo que deu certo no TikTok Shop",
+   "sub": "(sem gravar tudo do zero)",
+   "print3": "s5",
+   "dicas": [
+    {
+     "titulo": "Troque só o gancho",
+     "sub": "(o começo novo já muda quem para pra ver)"
+    },
+    {
+     "titulo": "Mude o cenário",
+     "sub": "(o mesmo produto na cozinha, no quarto ou na rua)"
+    },
+    {
+     "titulo": "Faça versões com outro ângulo",
+     "sub": "(esse app cria variações na mesma estrutura do vídeo)"
+    },
+    {
+     "titulo": "Mostre outro uso do produto",
+     "sub": "(um detalhe novo já vira um vídeo novo)"
+    },
+    {
+     "titulo": "Poste as versões em dias diferentes",
+     "sub": "(e veja qual segura mais gente até o final)"
+    }
+   ]
+  },
+  {
+   "id": "D18",
+   "titulo": "5 dicas pra afiliados usarem IA no TikTok Shop sem parecer robô",
+   "sub": "(o vídeo ainda tem que parecer de gente)",
+   "print3": "s7_prompts",
+   "dicas": [
+    {
+     "titulo": "Comece por um vídeo que já vendeu",
+     "sub": "(a IA trabalha melhor com uma base boa)"
+    },
+    {
+     "titulo": "Fale do seu jeito",
+     "sub": "(adapte a fala pro jeito que você conversa)"
+    },
+    {
+     "titulo": "Use um prompt pra cada cena",
+     "sub": "(esse app monta o prompt de cada cena do vídeo)"
+    },
+    {
+     "titulo": "Misture cena de IA com cena real",
+     "sub": "(o produto de verdade na mão passa confiança)"
+    },
+    {
+     "titulo": "Revise antes de postar",
+     "sub": "(corte o que soar artificial ou exagerado)"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D17",
+ "titulo_post": "5 dicas pra reaproveitar um vídeo que deu certo no TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1734131787988436616.jpg",
+     "assets/produtos/1733570427443447182.jpg",
+     "assets/produtos/1734248916088358216.jpg",
+     "assets/produtos/1734393052788262799.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra reaproveitar um vídeo que deu certo no TikTok Shop!!",
+   "sub": "(sem gravar tudo do zero)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738293188657775625.jpg"
+   },
+   "titulo": "1) Troque só o gancho",
+   "sub": "(o começo novo já muda quem para pra ver)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734832082710725921.jpg"
+   },
+   "titulo": "2) Mude o cenário",
+   "sub": "(o mesmo produto na cozinha, no quarto ou na rua)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-03_tenis/s5.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Faça versões com outro ângulo",
+   "sub": "(esse app cria variações na mesma estrutura do vídeo)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733954394573079604.jpg"
+   },
+   "titulo": "4) Mostre outro uso do produto",
+   "sub": "(um detalhe novo já vira um vídeo novo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737811812863608396.jpg"
+   },
+   "titulo": "5) Poste as versões em dias diferentes",
+   "sub": "(e veja qual segura mais gente até o final)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra reaproveitar um vídeo que deu certo no TikTok Shop ♻️\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

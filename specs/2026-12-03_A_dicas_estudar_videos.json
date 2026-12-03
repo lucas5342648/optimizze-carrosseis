@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D16",
+ "titulo_post": "5 dicas pra estudar os vídeos que já vendem no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1734393052788262799.jpg",
+     "assets/produtos/1733954578958156852.jpg",
+     "assets/produtos/1737294291945882795.jpg",
+     "assets/produtos/1734832082710725921.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra estudar os vídeos que já vendem no TikTok Shop!!",
+   "sub": "(e parar de chutar o que gravar)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734909824886146496.jpg"
+   },
+   "titulo": "1) Olhe os 3 primeiros segundos",
+   "sub": "(é ali que o vídeo segura ou perde a pessoa)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733383898298418670.jpg"
+   },
+   "titulo": "2) Repare como o produto aparece",
+   "sub": "(na mão, em uso, de perto ou no corpo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-03_tenis/s2.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Veja os que mais vendem num lugar só",
+   "sub": "(esse app junta os vídeos que mais vendem na semana)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734730668600297006.jpg"
+   },
+   "titulo": "4) Anote a ordem da fala",
+   "sub": "(problema, produto, detalhe, chamada)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734288351645239143.jpg"
+   },
+   "titulo": "5) Pegue a estrutura, não o vídeo",
+   "sub": "(troque a fala, o cenário e o seu jeito de mostrar)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra estudar os vídeos que já vendem no TikTok Shop 🔎\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
