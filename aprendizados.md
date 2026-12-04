@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-04
+- Sem viral (mediana dos últimos 10 fechados = 77,5 views; teto 3x ≈ 232; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Melhor recente: D02 "vários vídeos por dia" (30/11) fechou 110 views, 2 saves, 1 share, 8,7% de completion; vídeo robô (G8) 89 / 2 saves / 1 comment; D14 "afiliados não perderem tempo" (02/12) fechou 86 com 8,7% de completion. Pior: D13 fim de ano fechou só 30 (o sazonal não pegou, confirmado).
+- Por formato (fechados desde 28/11): dicas mediana 78,5 (10 posts; 7 saves no total) × video_tela 76,5 (4 posts com 24h+: 89, 80, 73, 62; 5 saves). Segue empate em views; as dicas seguram mais (completion 5–9% × 0–4%). Vídeo calça (G9) fechou 62 / 1 save.
+- 03/12 parcial (~15–20h): D16 estudar vídeos 59, vídeo tênis (G10) 59, D17 reaproveitar 42 / 1 save. D15 (02/12 21h) e D18 (03/12 21h) não aparecem no analytics: o rascunho das 21h parece ser o que mais fica sem postar.
+- Hipótese: temas de rotina/iniciante com "afiliados" no título (D02 110, D14 86, D01 82) ficam acima dos de técnica (D09 49, D17 42) e do sazonal (D13 30). Criei D19 primeiro vídeo (iniciante, no 12h), D20 organizar a semana (rotina), D21 mostrar o produto, e o gancho G11 "Vídeo pro TikTok Shop sem começar do zero: o passo a passo com IA".
+- Hoje: 12h D19 (s4, V1), 17h D20 (s5, V3), 19h video_tela projetor portátil (G11, R$ 152 mil, eletrônicos), 21h D21 (s6, dicas de gravação). Obs.: de novo criei sem querer um rascunho vazio no Zernio ao abrir o posts_create_post sem argumentos, mas desta vez consegui excluir (6b12a2f3352c756f24076a7e).
+
 ## 2026-12-03
 - Sem viral (mediana dos últimos 10 fechados = 75,5 views; teto 3x ≈ 227; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Melhor recente: D02 "vários vídeos por dia" (30/11 17h) subiu pra 109 views, 1 share, 1 save, 8,8% de completion; D08 vídeo com IA 91 / 2 saves. Pior: D09 ideias 49. 01/12 fechou: vídeo robô (G8) 87 / 2 saves / 1 comment (melhor video_tela até agora), D12 fala 79 / 1 save, D03 escolher produto 71.
