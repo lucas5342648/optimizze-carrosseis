@@ -504,6 +504,90 @@
      "sub": "(corte o que soar artificial ou exagerado)"
     }
    ]
+  },
+  {
+   "id": "D19",
+   "titulo": "5 dicas pro seu primeiro vídeo de TikTok Shop",
+   "sub": "(pra tirar do papel ainda hoje)",
+   "print3": "s4",
+   "dicas": [
+    {
+     "titulo": "Escolha um produto que você entende",
+     "sub": "(fica mais fácil falar com naturalidade)"
+    },
+    {
+     "titulo": "Não espere ter equipamento",
+     "sub": "(celular e luz de janela já resolvem)"
+    },
+    {
+     "titulo": "Siga a estrutura de um vídeo que já vendeu",
+     "sub": "(esse app monta o vídeo cena por cena: fala, ação e tom)"
+    },
+    {
+     "titulo": "Mostre o produto nos primeiros segundos",
+     "sub": "(quem rola o feed precisa ver o que é)"
+    },
+    {
+     "titulo": "Poste mesmo sem ficar perfeito",
+     "sub": "(o segundo vídeo já sai melhor que o primeiro)"
+    }
+   ]
+  },
+  {
+   "id": "D20",
+   "titulo": "5 dicas pra afiliados organizarem a semana de vídeos no TikTok Shop",
+   "sub": "(menos tempo travado, mais vídeo postado)",
+   "print3": "s5",
+   "dicas": [
+    {
+     "titulo": "Separe um dia só pra escolher produtos",
+     "sub": "(e deixe a lista pronta pra semana)"
+    },
+    {
+     "titulo": "Grave vários vídeos de uma vez",
+     "sub": "(mesmo cenário, mesma luz, troca só o produto)"
+    },
+    {
+     "titulo": "Tenha um banco de ganchos",
+     "sub": "(esse app te dá versões do mesmo vídeo com ganchos diferentes)"
+    },
+    {
+     "titulo": "Poste no mesmo horário todo dia",
+     "sub": "(fica mais fácil manter o ritmo)"
+    },
+    {
+     "titulo": "No fim da semana, veja o que funcionou",
+     "sub": "(e repita o que prendeu mais gente)"
+    }
+   ]
+  },
+  {
+   "id": "D21",
+   "titulo": "5 dicas pra mostrar o produto do jeito certo no TikTok Shop",
+   "sub": "(quem assiste precisa entender em segundos)",
+   "print3": "s6",
+   "dicas": [
+    {
+     "titulo": "Produto na mão logo no começo",
+     "sub": "(nada de enrolar antes de mostrar)"
+    },
+    {
+     "titulo": "Mostre o uso, não só a embalagem",
+     "sub": "(a pessoa quer se ver usando)"
+    },
+    {
+     "titulo": "Planeje cada cena antes de gravar",
+     "sub": "(esse app te dá as dicas de gravação de cada vídeo)"
+    },
+    {
+     "titulo": "Mostre um detalhe de perto",
+     "sub": "(textura, tamanho, acabamento)"
+    },
+    {
+     "titulo": "Fale como se fosse pra um amigo",
+     "sub": "(sem cara de propaganda)"
+    }
+   ]
   }
  ]
 }

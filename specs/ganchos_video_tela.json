@@ -88,6 +88,15 @@
     "Faz assim, com IA"
    ],
    "fala": "Não sabe o que gravar pro TikTok Shop? Faz assim, com IA."
+  },
+  {
+   "id": "G11",
+   "tela": [
+    "Vídeo pro [[TikTok Shop]]",
+    "sem começar do zero:",
+    "o passo a passo com IA"
+   ],
+   "fala": "Vídeo pro TikTok Shop sem começar do zero? Olha o passo a passo com IA."
   }
  ]
 }

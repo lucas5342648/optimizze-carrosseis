@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D19",
+ "titulo_post": "5 dicas pro seu primeiro vídeo de TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738106687738250249.jpg",
+     "assets/produtos/1731387777734051536.jpg",
+     "assets/produtos/1738357962383787413.jpg",
+     "assets/produtos/1736439604604471100.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pro seu primeiro vídeo de TikTok Shop!!",
+   "sub": "(pra tirar do papel ainda hoje)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731435132674410043.jpg"
+   },
+   "titulo": "1) Escolha um produto que você entende",
+   "sub": "(fica mais fácil falar com naturalidade)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732673590252963536.jpg"
+   },
+   "titulo": "2) Não espere ter equipamento",
+   "sub": "(celular e luz de janela já resolvem)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-04_projetor/s4.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Siga a estrutura de um vídeo que já vendeu",
+   "sub": "(esse app monta o vídeo cena por cena: fala, ação e tom)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738633390358955829.jpg"
+   },
+   "titulo": "4) Mostre o produto nos primeiros segundos",
+   "sub": "(quem rola o feed precisa ver o que é)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734248916088358216.jpg"
+   },
+   "titulo": "5) Poste mesmo sem ficar perfeito",
+   "sub": "(o segundo vídeo já sai melhor que o primeiro)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pro seu primeiro vídeo de TikTok Shop 🎬\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

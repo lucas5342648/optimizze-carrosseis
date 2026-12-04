@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D20",
+ "titulo_post": "5 dicas pra afiliados organizarem a semana de vídeos no TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733954578958156852.jpg",
+     "assets/produtos/1737294291945882795.jpg",
+     "assets/produtos/1734730668600297006.jpg",
+     "assets/produtos/1734288351645239143.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra afiliados organizarem a semana de vídeos no TikTok Shop!!",
+   "sub": "(menos tempo travado, mais vídeo postado)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738106687738250249.jpg"
+   },
+   "titulo": "1) Separe um dia só pra escolher produtos",
+   "sub": "(e deixe a lista pronta pra semana)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736378523664746282.jpg"
+   },
+   "titulo": "2) Grave vários vídeos de uma vez",
+   "sub": "(mesmo cenário, mesma luz, troca só o produto)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-04_projetor/s5.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Tenha um banco de ganchos",
+   "sub": "(esse app te dá versões do mesmo vídeo com ganchos diferentes)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731387777734051536.jpg"
+   },
+   "titulo": "4) Poste no mesmo horário todo dia",
+   "sub": "(fica mais fácil manter o ritmo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737811812863608396.jpg"
+   },
+   "titulo": "5) No fim da semana, veja o que funcionou",
+   "sub": "(e repita o que prendeu mais gente)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados organizarem a semana de vídeos no TikTok Shop 🗓️\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
