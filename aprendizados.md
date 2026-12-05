@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-05
+- Sem viral (mediana dos últimos 10 fechados = 76 views; teto 3x ≈ 228; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Platô: desde 28/11 quase tudo fica entre 60 e 93 views. Melhor segue D02 "vários vídeos por dia" (30/11) com 110 views, 2 saves, 1 share, 8,7% de completion; pior D13 fim de ano 30. 03/12 fechou: vídeo tênis (G10) 74 / 1 comment, D17 reaproveitar 73, D16 estudar 63.
+- Por formato (fechados desde 28/11): dicas mediana 75,5 (12 posts; 9 saves no total) × video_tela 74 (5 posts: 89, 80, 74, 73, 62; 6 saves). Empate de novo; completion das dicas (3–9%) segue acima do vídeo (0–4%).
+- 04/12 parcial (<24h): D19 primeiro vídeo 68 / 1 save, vídeo projetor (G11) 74 / 1 save, D20 organizar a semana 50 / 7% (postado 20:36). D21 (21h) não aparece: o rascunho das 21h ficou sem postar pela 5ª vez (D10, D11, D15, D18, D21). Hipótese: o horário das 21h não encaixa na rotina do Lucas; vale perguntar se troca pra 20h ou se fica com 3 posts.
+- Todos os 21 temas foram usados nos últimos 10 dias: criei D22 iniciantes não desistirem, D23 gravar vários vídeos de uma vez (variação do D02, o melhor, no mesmo horário das 17h) e D24 descobrir por que o vídeo não vendeu; gancho novo G12 "Antes de gravar pro TikTok Shop, faz esse passo a passo com IA".
+- Hoje: 12h D22 (s2, lista), 17h D23 (s5, V3), 19h video_tela air fryer Britânia 16L (G12, R$ 863 mil em 7 dias, estimado, casa), 21h D24 (s4, V1).
+
 ## 2026-12-04
 - Sem viral (mediana dos últimos 10 fechados = 77,5 views; teto 3x ≈ 232; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Melhor recente: D02 "vários vídeos por dia" (30/11) fechou 110 views, 2 saves, 1 share, 8,7% de completion; vídeo robô (G8) 89 / 2 saves / 1 comment; D14 "afiliados não perderem tempo" (02/12) fechou 86 com 8,7% de completion. Pior: D13 fim de ano fechou só 30 (o sazonal não pegou, confirmado).

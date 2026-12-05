@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D22",
+ "titulo_post": "5 dicas pra afiliados iniciantes não desistirem no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738293188657775625.jpg",
+     "assets/produtos/1733954394573079604.jpg",
+     "assets/produtos/1734730668600297006.jpg",
+     "assets/produtos/1734288351645239143.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra afiliados iniciantes não desistirem no TikTok Shop!!",
+   "sub": "(o começo é devagar pra todo mundo)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737294291945882795.jpg"
+   },
+   "titulo": "1) Tenha meta de vídeos, não de vendas",
+   "sub": "(postar você controla, vender não)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737811812863608396.jpg"
+   },
+   "titulo": "2) Compare você com você mesmo",
+   "sub": "(seu vídeo de hoje × o da semana passada)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-05_airfryer/s2.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Comece pelo que já vende",
+   "sub": "(esse app mostra os vídeos que mais vendem no TikTok Shop)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735570961602217680.jpg"
+   },
+   "titulo": "4) Anote o que testou em cada vídeo",
+   "sub": "(gancho, produto e horário)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734131787988436616.jpg"
+   },
+   "titulo": "5) Comemore os pequenos avanços",
+   "sub": "(o 1º comentário, o 1º salvamento)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados iniciantes não desistirem no TikTok Shop 🙌\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

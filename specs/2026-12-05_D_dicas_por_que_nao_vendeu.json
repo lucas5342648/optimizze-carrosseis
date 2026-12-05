@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D24",
+ "titulo_post": "5 dicas pra afiliados descobrirem por que o vídeo não vendeu no TikTok Shop",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1737294291945882795.jpg",
+     "assets/produtos/1737811812863608396.jpg",
+     "assets/produtos/1735570961602217680.jpg",
+     "assets/produtos/1734288351645239143.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra afiliados descobrirem por que o vídeo não vendeu no TikTok Shop!!",
+   "sub": "(antes de desistir do produto)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738293188657775625.jpg"
+   },
+   "titulo": "1) Veja em que segundo as pessoas saíram",
+   "sub": "(se caiu logo no começo, o problema é o gancho)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738147236633347198.jpg"
+   },
+   "titulo": "2) Confira se o produto aparece cedo",
+   "sub": "(quem não vê o produto não clica)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-05_airfryer/s4.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Compare com um vídeo que vendeu",
+   "sub": "(esse app mostra cena por cena: fala, ação e tom)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733954578958156852.jpg"
+   },
+   "titulo": "4) Leia os comentários",
+   "sub": "(as dúvidas mostram o que faltou explicar)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738396703453447177.jpg"
+   },
+   "titulo": "5) Mude uma coisa só no próximo",
+   "sub": "(assim você descobre o que fez diferença)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados descobrirem por que o vídeo não vendeu no TikTok Shop 🔍\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
