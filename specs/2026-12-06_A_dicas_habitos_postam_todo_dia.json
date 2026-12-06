@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D25",
+ "titulo_post": "5 hábitos de afiliados que postam todo dia no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1734884693606893257.jpg",
+     "assets/produtos/1738396710070617493.jpg",
+     "assets/produtos/1734626071123101622.jpg",
+     "assets/produtos/1735570984323941650.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 hábitos de afiliados que postam todo dia no TikTok Shop!!",
+   "sub": "(o que eles fazem diferente)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732046123509450570.jpg"
+   },
+   "titulo": "1) Têm um horário fixo pra gravar",
+   "sub": "(nem que seja meia hora por dia)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738106471868171273.jpg"
+   },
+   "titulo": "2) Anotam toda ideia de vídeo na hora",
+   "sub": "(viu um vídeo bom? vai pra lista)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-06_mangueira/s4.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Partem de um vídeo que já vendeu",
+   "sub": "(esse app monta cada cena com fala, ação e tom)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738827986203543382.jpg"
+   },
+   "titulo": "4) Gravam mais de um vídeo por vez",
+   "sub": "(aproveitam a luz e o cenário já montados)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738276622966752661.jpg"
+   },
+   "titulo": "5) Não esperam o vídeo perfeito",
+   "sub": "(postar e ajustar ensina mais que planejar)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 hábitos de afiliados que postam todo dia no TikTok Shop 🔥\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

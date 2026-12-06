@@ -600,6 +600,90 @@
   {
    "id": "D24",
    "titulo": "5 dicas pra afiliados descobrirem por que o vídeo não vendeu no TikTok Shop"
+  },
+  {
+   "id": "D25",
+   "titulo": "5 hábitos de afiliados que postam todo dia no TikTok Shop",
+   "sub": "(o que eles fazem diferente)",
+   "print3": "s4",
+   "dicas": [
+    {
+     "titulo": "Têm um horário fixo pra gravar",
+     "sub": "(nem que seja meia hora por dia)"
+    },
+    {
+     "titulo": "Anotam toda ideia de vídeo na hora",
+     "sub": "(viu um vídeo bom? vai pra lista)"
+    },
+    {
+     "titulo": "Partem de um vídeo que já vendeu",
+     "sub": "(esse app monta cada cena com fala, ação e tom)"
+    },
+    {
+     "titulo": "Gravam mais de um vídeo por vez",
+     "sub": "(aproveitam a luz e o cenário já montados)"
+    },
+    {
+     "titulo": "Não esperam o vídeo perfeito",
+     "sub": "(postar e ajustar ensina mais que planejar)"
+    }
+   ]
+  },
+  {
+   "id": "D26",
+   "titulo": "5 dicas pra afiliados testarem produtos novos no TikTok Shop",
+   "sub": "(sem perder tempo com produto parado)",
+   "print3": "s2",
+   "dicas": [
+    {
+     "titulo": "Olhe as vendas dos últimos 7 dias",
+     "sub": "(produto vendendo agora, não no mês passado)"
+    },
+    {
+     "titulo": "Veja se já tem vídeo vendendo dele",
+     "sub": "(vários vídeos vendendo = procura de verdade)"
+    },
+    {
+     "titulo": "Comece pelos vídeos que mais vendem",
+     "sub": "(esse app mostra a lista dos que mais vendem no TikTok Shop)"
+    },
+    {
+     "titulo": "Teste 2 ou 3 produtos na mesma semana",
+     "sub": "(e compare qual traz mais resultado)"
+    },
+    {
+     "titulo": "Peça amostra do que combina com você",
+     "sub": "(fica mais fácil falar do que você usaria)"
+    }
+   ]
+  },
+  {
+   "id": "D27",
+   "titulo": "5 dicas pra afiliados gravarem vídeo em casa pro TikTok Shop",
+   "sub": "(sem estúdio e sem equipamento caro)",
+   "print3": "s6",
+   "dicas": [
+    {
+     "titulo": "Grave perto da janela",
+     "sub": "(luz natural de frente pra você e pro produto)"
+    },
+    {
+     "titulo": "Arrume o fundo antes de gravar",
+     "sub": "(nada de bagunça disputando a atenção)"
+    },
+    {
+     "titulo": "Siga dicas de gravação do vídeo",
+     "sub": "(esse app te dá as dicas de gravação de cada vídeo)"
+    },
+    {
+     "titulo": "Apoie o celular em algo firme",
+     "sub": "(uma pilha de livros já resolve)"
+    },
+    {
+     "titulo": "Grave num lugar silencioso",
+     "sub": "(áudio ruim faz a pessoa passar o vídeo)"
+    }
+   ]
   }
  ]
 }

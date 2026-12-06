@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D26",
+ "titulo_post": "5 dicas pra afiliados testarem produtos novos no TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738488891848099221.jpg",
+     "assets/produtos/1735570916749509906.jpg",
+     "assets/produtos/1735923576227071479.jpg",
+     "assets/produtos/1734909824886146496.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra afiliados testarem produtos novos no TikTok Shop!!",
+   "sub": "(sem perder tempo com produto parado)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734884693606893257.jpg"
+   },
+   "titulo": "1) Olhe as vendas dos últimos 7 dias",
+   "sub": "(produto vendendo agora, não no mês passado)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736439604604471100.jpg"
+   },
+   "titulo": "2) Veja se já tem vídeo vendendo dele",
+   "sub": "(vários vídeos vendendo = procura de verdade)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-06_mangueira/s2.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Comece pelos vídeos que mais vendem",
+   "sub": "(esse app mostra a lista dos que mais vendem no TikTok Shop)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738396710070617493.jpg"
+   },
+   "titulo": "4) Teste 2 ou 3 produtos na mesma semana",
+   "sub": "(e compare qual traz mais resultado)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734626071123101622.jpg"
+   },
+   "titulo": "5) Peça amostra do que combina com você",
+   "sub": "(fica mais fácil falar do que você usaria)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados testarem produtos novos no TikTok Shop 🛒\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
