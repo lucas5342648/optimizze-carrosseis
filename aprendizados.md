@@ -7,6 +7,7 @@
 - 05/12 parcial (<24h): D23 vários de uma vez 71 / 1 save / 4,9%, vídeo air fryer (G12) 67 / 1 comment / 1 save, D22 não desistir 67 / 1,2%. De novo o rascunho das 21h (D24) não aparece: 6ª vez (D10, D11, D15, D18, D21, D24). Vale perguntar ao Lucas se troca o 21h pra 20h ou se fica com 3 posts.
 - Os 24 temas foram usados nos últimos 10 dias: criei D25 hábitos de quem posta todo dia (rotina, no 12h), D26 testar produtos novos e D27 gravar vídeo em casa; gancho novo G13 "Vídeo pro TikTok Shop em 5 passos, usando IA" (testa número de passos no gancho, perto do G11 que foi o melhor).
 - Hoje: 12h D25 (s4, V1), 17h D26 (s2, lista), 19h video_tela mangueira p/ lavadora (G13, R$ 72 mil em 7 dias, estimado, ferramentas), 21h D27 (s6, dicas de gravação).
+- 08:45: a rotina rodou 2x hoje. Na 2ª, os rascunhos das 17h (D26) e 21h (D27) estavam `failed` ("TikTok could not download the image", imagens OK no GitHub). Retry no Zernio resolveu (D26 na 1ª, D27 na 2ª tentativa). Nada foi recriado nem duplicado.
 
 ## 2026-12-05
 - Sem viral (mediana dos últimos 10 fechados = 76 views; teto 3x ≈ 228; nenhum perto de 2.000). Segue 5 dicas + video_tela.
