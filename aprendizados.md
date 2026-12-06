@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-06
+- Sem viral (mediana dos últimos 10 fechados = 76 views; teto 3x ≈ 228; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Destaque: o vídeo do projetor (G11 "Vídeo pro TikTok Shop sem começar do zero", 04/12) subiu de 74 pra 118 views com 24h+: melhor video_tela até agora e 2º melhor post desde 28/11 (atrás só do D02, 110→110). Pior recente: D13 fim de ano 31.
+- Por formato (fechados desde 28/11): dicas mediana 76,5 (14 posts; 11 saves no total; completion 1–9%) × video_tela 79 (6 posts: 118, 89, 80, 78, 73, 62; 7 saves; completion 0–3%). O vídeo voltou a ficar levemente à frente em views; as dicas seguem segurando mais.
+- 05/12 parcial (<24h): D23 vários de uma vez 71 / 1 save / 4,9%, vídeo air fryer (G12) 67 / 1 comment / 1 save, D22 não desistir 67 / 1,2%. De novo o rascunho das 21h (D24) não aparece: 6ª vez (D10, D11, D15, D18, D21, D24). Vale perguntar ao Lucas se troca o 21h pra 20h ou se fica com 3 posts.
+- Os 24 temas foram usados nos últimos 10 dias: criei D25 hábitos de quem posta todo dia (rotina, no 12h), D26 testar produtos novos e D27 gravar vídeo em casa; gancho novo G13 "Vídeo pro TikTok Shop em 5 passos, usando IA" (testa número de passos no gancho, perto do G11 que foi o melhor).
+- Hoje: 12h D25 (s4, V1), 17h D26 (s2, lista), 19h video_tela mangueira p/ lavadora (G13, R$ 72 mil em 7 dias, estimado, ferramentas), 21h D27 (s6, dicas de gravação).
+
 ## 2026-12-05
 - Sem viral (mediana dos últimos 10 fechados = 76 views; teto 3x ≈ 228; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Platô: desde 28/11 quase tudo fica entre 60 e 93 views. Melhor segue D02 "vários vídeos por dia" (30/11) com 110 views, 2 saves, 1 share, 8,7% de completion; pior D13 fim de ano 30. 03/12 fechou: vídeo tênis (G10) 74 / 1 comment, D17 reaproveitar 73, D16 estudar 63.
