@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D29",
+ "titulo_post": "5 dicas pra afiliados fazerem mais vídeos em menos tempo no TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738106687738250249.jpg",
+     "assets/produtos/1736378523664746282.jpg",
+     "assets/produtos/1734626071123101622.jpg",
+     "assets/produtos/1738357962383787413.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra afiliados fazerem mais vídeos em menos tempo no TikTok Shop!!",
+   "sub": "(sem perder a qualidade)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737811812863608396.jpg"
+   },
+   "titulo": "1) Deixe o cenário sempre montado",
+   "sub": "(luz e fundo prontos economizam tempo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734884693606893257.jpg"
+   },
+   "titulo": "2) Grave vários produtos no mesmo dia",
+   "sub": "(troca o produto, mantém o cenário)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-07_aspirador/s7_prompts.jpg",
+    "brilho": 0.45
+   },
+   "titulo": "3) Use IA pra montar as cenas",
+   "sub": "(esse app te dá o prompt de cada cena)",
+   "y": 0.52
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732046123509450570.jpg"
+   },
+   "titulo": "4) Reaproveite a estrutura que funcionou",
+   "sub": "(um vídeo bom vira molde pra outros produtos)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738396710070617493.jpg"
+   },
+   "titulo": "5) Edite tudo de uma vez só",
+   "sub": "(é mais rápido que editar um por dia)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados fazerem mais vídeos em menos tempo no TikTok Shop ⏱️\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

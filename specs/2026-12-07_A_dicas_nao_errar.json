@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D28",
+ "titulo_post": "5 dicas pra afiliados iniciantes não errarem no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1734442896002286628.jpg",
+     "assets/produtos/1731476589997163983.jpg",
+     "assets/produtos/1732073660836513257.jpg",
+     "assets/produtos/1734730668600297006.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra afiliados iniciantes não errarem no TikTok Shop!!",
+   "sub": "(os erros que eu mais vejo)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738147236633347198.jpg"
+   },
+   "titulo": "1) Não divulgue 10 nichos ao mesmo tempo",
+   "sub": "(escolha um e fique nele por um tempo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734288351645239143.jpg"
+   },
+   "titulo": "2) Não fale do produto antes de prender a atenção",
+   "sub": "(o começo do vídeo é o gancho)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-07_aspirador/s2.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Não escolha produto no achismo",
+   "sub": "(esse app mostra os vídeos que mais venderam na semana)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734131787988436616.jpg"
+   },
+   "titulo": "4) Não julgue pelo resultado de um vídeo só",
+   "sub": "(olhe a semana inteira antes de decidir)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733954578958156852.jpg"
+   },
+   "titulo": "5) Não pare depois de poucos vídeos",
+   "sub": "(a constância ensina o que funciona)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados iniciantes não errarem no TikTok Shop 🚫\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D30",
+ "titulo_post": "5 dicas pra quando seus vídeos do TikTok Shop não saem do lugar",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738293188657775625.jpg",
+     "assets/produtos/1735923576227071479.jpg",
+     "assets/produtos/1733954578958156852.jpg",
+     "assets/produtos/1731387777734051536.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra quando seus vídeos do TikTok Shop não saem do lugar!!",
+   "sub": "(o que mudar primeiro)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734442896002286628.jpg"
+   },
+   "titulo": "1) Mude o gancho antes de mudar o produto",
+   "sub": "(é o começo que segura quem tá rolando)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731435132674410043.jpg"
+   },
+   "titulo": "2) Mostre o produto em uso logo no início",
+   "sub": "(ninguém espera o fim pra ver)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-07_aspirador/s5.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Teste outro começo no mesmo vídeo",
+   "sub": "(esse app cria versões com ganchos diferentes)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732073660836513257.jpg"
+   },
+   "titulo": "4) Fale como se fosse pra um amigo",
+   "sub": "(tom de conversa, não de propaganda)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731476589997163983.jpg"
+   },
+   "titulo": "5) Compare seus vídeos da semana",
+   "sub": "(repita o que segurou mais gente)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra quando seus vídeos do TikTok Shop não saem do lugar 📉\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
