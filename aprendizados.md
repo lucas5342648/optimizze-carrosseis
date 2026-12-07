@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-07
+- Sem viral (mediana dos últimos 10 fechados = 81,5 views; teto 3x ≈ 245; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Melhor recente: vídeo do projetor (G11 "Vídeo pro TikTok Shop sem começar do zero", 04/12) subiu pra 132 views: o melhor post desde 28/11 (passou o D02, 111). Pior: D13 fim de ano 32. 05/12 fechou: vídeo air fryer (G12) 82 / 2 comments, D22 82, D23 81.
+- Por formato (desde 28/11, analytics de hoje): dicas mediana 74 (19 posts) × video_tela 81,5 (8 posts: 132, 93, 86, 82, 81, 80, 73, 62). O vídeo passou as dicas em views e é o que mais puxa comment (TTS); as dicas seguem com completion maior. Saves caíram no analytics de hoje (vários posts que tinham 1 save agora mostram 0: revisão do TikTok, não da rotina).
+- 06/12 parcial (<16h): D25 hábitos 73, vídeo mangueira (G13) 81 em ~12h, D26 testar produtos 36 (postado 18:53), D27 gravar em casa 40 (postado 21:44). Desta vez o das 21h foi postado.
+- Hipótese: o gancho G11 "sem começar do zero" é o que mais engatou; hoje G14 repete a ideia com outra redação ("Seu próximo vídeo pro TikTok Shop sem começar do zero"). Dicas: D29 repete o tema do D02 (mais vídeos em menos tempo).
+- Hoje: 12h D28 não errar (s2, lista), 17h D29 mais vídeos em menos tempo (s7_prompts), 19h video_tela aspirador vertical WAP (G14, R$ 220 mil em 7 dias, estimado, casa), 21h D30 vídeos que não saem do lugar (s5, V3). Perfume Mawwal descartado: o roteiro citava uma pessoa real e prometia atração.
+
 ## 2026-12-06
 - Sem viral (mediana dos últimos 10 fechados = 76 views; teto 3x ≈ 228; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Destaque: o vídeo do projetor (G11 "Vídeo pro TikTok Shop sem começar do zero", 04/12) subiu de 74 pra 118 views com 24h+: melhor video_tela até agora e 2º melhor post desde 28/11 (atrás só do D02, 110→110). Pior recente: D13 fim de ano 31.
