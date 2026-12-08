@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-08
+- Sem viral (mediana dos últimos 10 fechados = 93,5 views; teto 3x ≈ 280; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Melhor recente: vídeo do projetor (G11, 04/12) subiu pra 138 views; vídeo da mangueira (G13 "em 5 passos", 06/12) fechou 114, e o D27 gravar em casa (06/12, 21h) 107. Pior: D13 fim de ano 32; D26 testar produtos 51.
+- Por formato (fechados desde 28/11): video_tela mediana 90 (8 posts; 10 saves) × dicas 82 (19 posts; 13 saves). O vídeo segue à frente em views e comments; as dicas, em completion (até 10%).
+- 07/12 parcial (~11–17h): D28 não errar 54 (10,8% de completion), D29 mais vídeos em menos tempo 53 / 2 saves / 9,2%, vídeo aspirador (G14) 54, D30 40. Os 4 foram postados (inclusive o das 21h, às 21:35): o "21h esquecido" não se repetiu nos últimos 2 dias.
+- Hipótese: ganchos de vídeo com número/caminho ("em 5 passos", "sem começar do zero") são os que mais puxam. Hoje G15 junta os dois ("O jeito mais rápido... com IA (5 passos)"). Dicas: os 30 temas foram usados nos últimos 10 dias, criei D31 perder a vergonha de gravar, D32 decidir o que gravar hoje, D33 mesmo produto em vários vídeos (rotina/iniciante, que é o que mais segura).
+- Hoje: 12h D32 (s2, lista), 17h D31 (s4, V1), 19h video_tela caixa de som Mondial CM-700 (G15, R$ 113 mil em 7 dias, estimado, eletrônicos), 21h D33 (s5, V3).
+
 ## 2026-12-07
 - Sem viral (mediana dos últimos 10 fechados = 81,5 views; teto 3x ≈ 245; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Melhor recente: vídeo do projetor (G11 "Vídeo pro TikTok Shop sem começar do zero", 04/12) subiu pra 132 views: o melhor post desde 28/11 (passou o D02, 111). Pior: D13 fim de ano 32. 05/12 fechou: vídeo air fryer (G12) 82 / 2 comments, D22 82, D23 81.
