@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D31",
+ "titulo_post": "5 dicas pra afiliados perderem a vergonha de gravar pro TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1734832082710725921.jpg",
+     "assets/produtos/1732573219489089229.jpg",
+     "assets/produtos/1736676764978611475.jpg",
+     "assets/produtos/1734248916088358216.jpg"
+    ],
+    "cor": "#f3e9e4"
+   },
+   "titulo": "5 dicas pra afiliados perderem a vergonha de gravar pro TikTok Shop!!",
+   "sub": "(dá pra começar hoje)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738276622966752661.jpg"
+   },
+   "titulo": "1) Comece gravando só as mãos e o produto",
+   "sub": "(ninguém precisa ver seu rosto no início)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735829740724258058.jpg"
+   },
+   "titulo": "2) Grave várias vezes e poste a melhor",
+   "sub": "(o primeiro take quase nunca é o certo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-08_caixasom/s4.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Siga uma fala pronta, cena por cena",
+   "sub": "(esse app te dá fala, ação e tom de cada cena)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733909872787096580.jpg"
+   },
+   "titulo": "4) Fale como se explicasse pra um amigo",
+   "sub": "(pensa em uma pessoa só)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738827986203543382.jpg"
+   },
+   "titulo": "5) Poste antes de achar perfeito",
+   "sub": "(o próximo sai melhor que esse)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados perderem a vergonha de gravar pro TikTok Shop 🎥\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

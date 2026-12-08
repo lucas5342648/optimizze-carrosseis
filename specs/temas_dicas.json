@@ -768,6 +768,90 @@
      "sub": "(repita o que segurou mais gente)"
     }
    ]
+  },
+  {
+   "id": "D31",
+   "titulo": "5 dicas pra afiliados perderem a vergonha de gravar pro TikTok Shop",
+   "sub": "(dá pra começar hoje)",
+   "print3": "s4",
+   "dicas": [
+    {
+     "titulo": "Comece gravando só as mãos e o produto",
+     "sub": "(ninguém precisa ver seu rosto no início)"
+    },
+    {
+     "titulo": "Grave várias vezes e poste a melhor",
+     "sub": "(o primeiro take quase nunca é o certo)"
+    },
+    {
+     "titulo": "Siga uma fala pronta, cena por cena",
+     "sub": "(esse app te dá fala, ação e tom de cada cena)"
+    },
+    {
+     "titulo": "Fale como se explicasse pra um amigo",
+     "sub": "(pensa em uma pessoa só)"
+    },
+    {
+     "titulo": "Poste antes de achar perfeito",
+     "sub": "(o próximo sai melhor que esse)"
+    }
+   ]
+  },
+  {
+   "id": "D32",
+   "titulo": "5 dicas pra afiliados decidirem o que gravar hoje no TikTok Shop",
+   "sub": "(sem perder a manhã escolhendo)",
+   "print3": "s2",
+   "dicas": [
+    {
+     "titulo": "Olhe o que está vendendo essa semana",
+     "sub": "(não o que vendia mês passado)"
+    },
+    {
+     "titulo": "Escolha um produto que dá pra mostrar em uso",
+     "sub": "(mostrar vale mais que descrever)"
+    },
+    {
+     "titulo": "Comece por um vídeo que já vendeu",
+     "sub": "(esse app mostra os que mais vendem)"
+    },
+    {
+     "titulo": "Prefira produto que resolve um problema simples",
+     "sub": "(fica fácil explicar em poucos segundos)"
+    },
+    {
+     "titulo": "Decida antes de abrir a câmera",
+     "sub": "(escolher na hora trava o dia todo)"
+    }
+   ]
+  },
+  {
+   "id": "D33",
+   "titulo": "5 dicas pra fazer o mesmo produto render vários vídeos no TikTok Shop",
+   "sub": "(sem repetir o mesmo vídeo)",
+   "print3": "s5",
+   "dicas": [
+    {
+     "titulo": "Mude o começo e mantenha o resto",
+     "sub": "(um gancho novo já vira outro vídeo)"
+    },
+    {
+     "titulo": "Grave em outro canto da casa",
+     "sub": "(cenário novo, vídeo novo)"
+    },
+    {
+     "titulo": "Faça versões com outro contexto",
+     "sub": "(esse app cria variações do mesmo vídeo)"
+    },
+    {
+     "titulo": "Fale com outro tipo de comprador",
+     "sub": "(quem usa no dia a dia, quem compra de presente)"
+    },
+    {
+     "titulo": "Poste em horários diferentes",
+     "sub": "(veja quando seu público responde mais)"
+    }
+   ]
   }
  ]
 }
