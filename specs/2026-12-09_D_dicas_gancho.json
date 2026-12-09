@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D04",
+ "titulo_post": "5 dicas de gancho pra prender nos 3 primeiros segundos no TikTok Shop",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1736759917976389307.jpg",
+     "assets/produtos/1738293188657775625.jpg",
+     "assets/produtos/1734730668600297006.jpg",
+     "assets/produtos/1734288351645239143.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas de gancho pra prender nos 3 primeiros segundos no TikTok Shop!!",
+   "sub": "(salva pra usar no próximo vídeo)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738147236633347198.jpg"
+   },
+   "titulo": "1) Abra com o resultado, não com \"oi gente\"",
+   "sub": "(a apresentação faz a pessoa passar)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738357962383787413.jpg"
+   },
+   "titulo": "2) Fale de uma dor que a pessoa sente",
+   "sub": "(prende mais que o nome do produto)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-09_tapete/s5.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Teste 3 ganchos pro mesmo vídeo",
+   "sub": "(esse app me dá 3 versões do gancho de um vídeo que já vendeu)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734884693606893257.jpg"
+   },
+   "titulo": "4) Mostre o produto em ação no 1º segundo",
+   "sub": "(o olho para antes do ouvido)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738106687738250249.jpg"
+   },
+   "titulo": "5) Corte o silêncio do começo",
+   "sub": "(meio segundo parado já faz a pessoa passar)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas de gancho pra prender nos 3 primeiros segundos no TikTok Shop 🎣\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D08",
+ "titulo_post": "5 dicas pra fazer vídeo com IA pro TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1734884693606893257.jpg",
+     "assets/produtos/1738357962383787413.jpg",
+     "assets/produtos/1737811812863608396.jpg",
+     "assets/produtos/1732046123509450570.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra fazer vídeo com IA pro TikTok Shop!!",
+   "sub": "(sem precisar aparecer)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738106471868171273.jpg"
+   },
+   "titulo": "1) Parta de um vídeo que já vendeu",
+   "sub": "(a IA segue melhor uma estrutura pronta)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732151854172899220.jpg"
+   },
+   "titulo": "2) Quebre o vídeo em cenas curtas",
+   "sub": "(as IAs de vídeo erram menos assim)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-09_tapete/s7_prompts.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Um prompt por cena, com fala, ação e cenário",
+   "sub": "(esse app monta o prompt de cada cena pra mim)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733954578958156852.jpg"
+   },
+   "titulo": "4) Anexe a foto real do produto",
+   "sub": "(senão a IA inventa um parecido)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734131787988436616.jpg"
+   },
+   "titulo": "5) Marque como conteúdo de IA ao postar",
+   "sub": "(o TikTok pede isso em vídeo realista)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra fazer vídeo com IA pro TikTok Shop 🤖\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
