@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-09
+- Sem viral (mediana dos últimos 10 fechados = 80 views; teto 3x = 240; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Melhor recente: vídeo do projetor (G11, 04/12) fechou 140 views; vídeo da mangueira (G13 "em 5 passos", 06/12) 125; vídeo air fryer (G12) 106 / 3 comments / 3 saves. Pior: D13 fim de ano 32; D30 não saem do lugar 40 → 58.
+- Por formato (fechados desde 28/11): video_tela mediana 87 (9 posts; 11 saves) × dicas 78 (22 posts; 15 saves). O vídeo segue à frente em views e comments; as dicas, em completion (07/12 D28 fechou com 12,5%).
+- 08/12 parcial (<24h): D32 decidir o que gravar 46, D31 perder a vergonha 57 / 8,2%, vídeo caixa de som (G15) 53 (postado 21:21). D33 (21h) não aparece: o rascunho das 21h ficou sem postar de novo (7ª vez).
+- Todos os 33 temas e os 15 ganchos já tinham uso recente; voltei com os que já passaram da janela (D01, D04, D08 de 28/11, com texto reescrito; G1 de 24/11, o gancho original do viral do Lucas). Hipótese: G1 é o gancho mais próximo do vídeo de 45,6 mil views; se ficar acima de 100, os ganchos "como criar + passo a passo" seguem sendo a base.
+- Hoje: 12h D01 começando (s2, lista), 17h D08 vídeo com IA (s7_prompts), 19h video_tela tapete felpudo 3x2m (G1, R$ 111 mil em 7 dias, estimado, casa), 21h D04 gancho (s5, V3).
+
 ## 2026-12-08
 - Sem viral (mediana dos últimos 10 fechados = 93,5 views; teto 3x ≈ 280; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Melhor recente: vídeo do projetor (G11, 04/12) subiu pra 138 views; vídeo da mangueira (G13 "em 5 passos", 06/12) fechou 114, e o D27 gravar em casa (06/12, 21h) 107. Pior: D13 fim de ano 32; D26 testar produtos 51.
