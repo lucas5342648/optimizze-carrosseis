@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-10
+- Sem viral (mediana dos últimos 10 fechados = 71,5 views; teto 3x ≈ 215; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Melhor recente: vídeo do projetor (G11, 04/12) fechou 141 views; vídeo da mangueira (G13, 06/12) 130; D27 gravar em casa 107. Pior: D13 fim de ano 32; D26 testar produtos 52.
+- Por formato (fechados desde 28/11): video_tela mediana 83,5 (10 posts; 11 saves) × dicas 78 (24 posts; 15 saves). 08/12 fechou fraco: D32 55, vídeo caixa de som (G15) 63, D31 75 / 7,2%; D33 (21h) não foi postado (8ª vez).
+- 09/12 parcial (<24h): os 4 foram postados (21h às 21:44) e os 4 estão em 59–60 views; G1 (gancho original) ainda não se destacou. Tendência de queda leve: últimos 7 posts entre 55 e 75.
+- criar_variacoes falhou 3x hoje (monitor AOC, legging, calça). Reaproveitei o projeto de 02/12 da calça de alfaiataria (mesmo vídeo, hoje nº 1 da biblioteca com R$ 416 mil em 7 dias, estimado).
+- Hoje: 12h D10 sem cara de anúncio (s6, dicas de gravação), 17h D05 sem aparecer (s4, V1), 19h video_tela calça alfaiataria (G2), 21h D09 nunca sem ideia (s5, V3). Hipótese: temas práticos de gravação (D05/D10) seguram mais que temas de rotina.
+
 ## 2026-12-09
 - Sem viral (mediana dos últimos 10 fechados = 80 views; teto 3x = 240; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Melhor recente: vídeo do projetor (G11, 04/12) fechou 140 views; vídeo da mangueira (G13 "em 5 passos", 06/12) 125; vídeo air fryer (G12) 106 / 3 comments / 3 saves. Pior: D13 fim de ano 32; D30 não saem do lugar 40 → 58.
