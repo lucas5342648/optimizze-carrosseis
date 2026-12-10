@@ -11,6 +11,30 @@ Tudo em português do Brasil, fuso America/Sao_Paulo.
   Desde 11/11 também responde "link", "aplicativo", "app" e "ferramenta", e as respostas não citam o nome da marca.
 - Imagens públicas: `https://raw.githubusercontent.com/lucas5342648/optimizze-carrosseis/main/<caminho>`
 
+## POSTAGEM PELO "+" COM GOOGLE DRIVE (desde 11/12, pedido do Lucas em 10/12) — VALE ACIMA DE TUDO QUE CONFLITAR ABAIXO
+Análise de 10/12: desde 30/10 todo post nasce pela API do Zernio e a mediana caiu pra ~65-75 views em QUALQUER formato
+(antes, pelo app: ~850 em jun-ago, ~420 em set-out). Hipótese do Lucas: o TikTok segura post que vem de app externo.
+**TESTE de 7 dias (11/12 a 17/12):** a rotina produz os 4 posts do dia como sempre (mesmos formatos e horários:
+12:00 dicas, 17:00 dicas, 19:00 video_tela, 21:00 dicas) e ENTREGA NO GOOGLE DRIVE; o Lucas baixa e posta pelo "+" do TikTok.
+- **NUNCA criar post no Zernio** durante o teste (nem rascunho, nem agendado). O Zernio continua só pra métricas e Drive.
+- Drive (via Zernio, conta Google com escopo `files`; só enxerga o que ele mesmo criou): ids em `drive.json`
+  (`account_id`, `raiz` = pasta "Posts TikTok"). Por dia: `files_create_folder` "AAAA-MM-DD" dentro da raiz; dentro dela,
+  4 pastas "1 - 12h - <tema curto>", "2 - 17h - <tema curto>", "3 - 19h - video - <produto>", "4 - 21h - <tema curto>".
+- Em cada pasta: `files_upload_file` com `url` = link raw do GitHub (o push tem que vir ANTES), imagens "01.jpg".."06.jpg"
+  (`image/jpeg`) ou "video.mp4" (`video/mp4`), e a legenda: grave `carrosseis/<pasta>/legenda.txt` (legenda completa com
+  hashtags) e suba com `content_type` "text/plain", `convert_to` "application/vnd.google-apps.document", nome "Legenda".
+  Confira com `files_list_files` que cada pasta tem tudo.
+- Grave `posts_do_dia/AAAA-MM-DD.json` (lista com horario, formato, titulo, legenda, pasta_drive =
+  https://drive.google.com/drive/folders/<id da pasta do horário>, dia_drive = link da pasta do dia, midia = links raw) e faça push:
+  os lembretes das 11:50/16:50/18:50/20:50 leem esse arquivo.
+- historico.csv: horário "12:00 (+)" etc., zernio_post_id vazio. Métricas: os posts pelo "+" aparecem no
+  `analytics_get_analytics` como externos (sem latePostId): case pelo dia/horário de publicação e pelo começo da legenda,
+  e guarde o platformPostId na coluna zernio_post_id.
+- Mensagem da manhã: link da pasta do dia no Drive + qual vai em cada horário.
+- Em **18/12**: compare os posts pelo "+" (11-17/12) com os rascunhos de 24/11-09/12 (mediana 74, máx 141, nenhum >300)
+  e com os do app de set-out (mediana ~420); registre em aprendizados.md e mande o resultado ao Lucas perguntando como seguir.
+- Se o Drive falhar: mande os arquivos no SendUserFile + os links raw e avise o Lucas. Não volte pros rascunhos do Zernio.
+
 ## ESTRATÉGIA DESDE 28/11 (pedido do Lucas em 27/11) — VALE ACIMA DE TUDO QUE CONFLITAR ABAIXO
 **4 posts por dia, todos como RASCUNHO pro Lucas postar com música (ver "POSTAGEM PELO LUCAS"):**
 **12:00 dicas · 17:00 dicas · 19:00 video_tela · 21:00 dicas.** O premium, o rodízio de formatos (ranking, raio-X,
