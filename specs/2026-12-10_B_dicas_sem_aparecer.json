@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D05",
+ "titulo_post": "5 dicas pra gravar vídeo pro TikTok Shop sem aparecer",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733383898298418670.jpg",
+     "assets/produtos/1731435132674410043.jpg",
+     "assets/produtos/1738396710070617493.jpg",
+     "assets/produtos/1738413830261212436.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra gravar vídeo pro TikTok Shop sem aparecer!!",
+   "sub": "(dá pra fazer vídeo sem mostrar o rosto)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731665066105865445.jpg"
+   },
+   "titulo": "1) Grave POV: só as mãos e o produto",
+   "sub": "(o produto vira o protagonista)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731428535156966971.jpg"
+   },
+   "titulo": "2) Grave perto da janela, com a luz de frente",
+   "sub": "(não precisa de ring light)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-10_calca/s4.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Grave cena por cena, com a fala pronta",
+   "sub": "(esse app me diz a fala, a ação e o tom de cada cena)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735570916749509906.jpg"
+   },
+   "titulo": "4) Mostre de perto: textura, tamanho, funcionando",
+   "sub": "(é o que a foto da loja não mostra)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735570961602217680.jpg"
+   },
+   "titulo": "5) Grave a imagem primeiro e a voz depois",
+   "sub": "(narrar com calma deixa tudo mais natural)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra gravar vídeo pro TikTok Shop sem aparecer 🙈\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
