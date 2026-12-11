@@ -1,5 +1,12 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-11 (1º dia do teste do "+", entrega no Google Drive)
+- Sem viral (mediana dos últimos 10 fechados = 71 views; teto 3x ≈ 213; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- 09/12 fechou todo entre 69 e 78: D04 gancho 78 (8,5% de completion), D08 vídeo com IA 77, vídeo tapete (G1, o gancho original) 73 / 1 save, D01 começando 69. O G1 não se destacou: o gancho sozinho não explica a queda.
+- 10/12: só o D05 sem aparecer (17h) apareceu no analytics, com 52 views / 8,5% em ~16h. Os de 12h, 19h e 21h de 10/12 ainda não aparecem (não postados ou ainda não sincronizados).
+- Linha de base pro teste do "+" (rascunhos de 28/11 a 09/12, fechados): dicas mediana 79 (27 posts; 15 saves), video_tela 80 (11 posts; 12 saves). Melhor do período: vídeo do projetor (G11) 141; pior: D13 fim de ano 32.
+- Hoje (pelo "+", via Drive): 12h D02 vários vídeos por dia (s4, V1), 17h D11 prender até o final (s6, dicas de gravação), 19h video_tela câmera wi-fi Intelbras (G4, R$ 64 mil em 7 dias, estimado), 21h D03 escolher produto (s2, lista). criar_variacoes voltou a funcionar (1ª tentativa, ~3 min).
+
 ## 2026-12-10
 - Sem viral (mediana dos últimos 10 fechados = 71,5 views; teto 3x ≈ 215; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - Melhor recente: vídeo do projetor (G11, 04/12) fechou 141 views; vídeo da mangueira (G13, 06/12) 130; D27 gravar em casa 107. Pior: D13 fim de ano 32; D26 testar produtos 52.
