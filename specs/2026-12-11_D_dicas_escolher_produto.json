@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D03",
+ "titulo_post": "5 dicas pra escolher produto pra divulgar no TikTok Shop",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733383898298418670.jpg",
+     "assets/produtos/1731435132674410043.jpg",
+     "assets/produtos/1736439604604471100.jpg",
+     "assets/produtos/1738827986203543382.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra escolher produto pra divulgar no TikTok Shop!!",
+   "sub": "(antes de gastar tempo gravando)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732073660836513257.jpg"
+   },
+   "titulo": "1) Olhe as vendas dos últimos 7 dias, não do mês",
+   "sub": "(produto bom é o que está vendendo agora)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735829740724258058.jpg"
+   },
+   "titulo": "2) Prefira produto com vários vídeos vendendo",
+   "sub": "(sinal de que não foi sorte de um vídeo só)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-11_camera/s2.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Eu vejo tudo isso numa lista só, com o faturamento de cada vídeo",
+   "sub": "(esse app atualiza todo dia)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734592296090895958.jpg"
+   },
+   "titulo": "4) Fuja de produto que só vende com promessa milagrosa",
+   "sub": "(dá dor de cabeça e o vídeo cai)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732258778118391461.jpg"
+   },
+   "titulo": "5) Escolha algo que você consegue mostrar funcionando",
+   "sub": "(demonstração vende mais que explicação)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra escolher produto pra divulgar no TikTok Shop 🛒\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

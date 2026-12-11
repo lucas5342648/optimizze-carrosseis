@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D02",
+ "titulo_post": "5 dicas pra fazer vários vídeos por dia no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738783183280047692.jpg",
+     "assets/produtos/1738293188657775625.jpg",
+     "assets/produtos/1732673590252963536.jpg",
+     "assets/produtos/1733954394573079604.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra fazer vários vídeos por dia no TikTok Shop!!",
+   "sub": "(o que eu queria ter sabido quando comecei)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737294291945882795.jpg"
+   },
+   "titulo": "1) Separe 1 dia só pra gravar a semana",
+   "sub": "(grava vários produtos de uma vez e posta nos outros dias)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733358016393282888.jpg"
+   },
+   "titulo": "2) Comece de um vídeo que já vendeu",
+   "sub": "(o gancho, a ordem e o final já foram testados)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-11_camera/s4.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Tire 3 vídeos novos de 1 que já vendeu",
+   "sub": "(esse app monta as 3 versões, cena por cena)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734248916088358216.jpg"
+   },
+   "titulo": "4) Grave só as mãos e o produto",
+   "sub": "(sem precisar aparecer nem montar cenário)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734288351645239143.jpg"
+   },
+   "titulo": "5) Teste ganchos diferentes no mesmo vídeo",
+   "sub": "(e vê qual traz mais resultado)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra fazer vários vídeos por dia no TikTok Shop 🎬\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
