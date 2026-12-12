@@ -1,5 +1,12 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-12 (2º dia do teste do "+")
+- Sem viral (mediana dos últimos 10 fechados = 69,5 views; teto 3x ≈ 210; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- 1º dia do "+" (11/12), parcial com 10–21h: 12h D02 59 views (postado 12:48), 17h D11 47 / 1 save (18:12), vídeo câmera (G4) 34 em ~11h (22:09). O 21h (D03) não aparece no analytics. Por enquanto o "+" está NO MESMO patamar dos rascunhos (59/47 em <24h × rascunhos que fechavam em 70–80): ainda sem sinal de destrava; reavaliar com 24h+.
+- Nos posts pelo "+", a descrição no TikTok ficou só com as hashtags (sem o título do post). Pode ser só a forma como o Lucas colou; o título tá na 1ª linha do Doc "Legenda".
+- 10/12 fechou: só o D05 sem aparecer (17h) foi postado, 59 views / 7,5%. Por formato (rascunhos fechados 28/11–10/12): dicas mediana 80 (28 posts; 17 saves) × video_tela 80 (11 posts; 11 saves): empate.
+- Hoje (pelo "+", via Drive): 12h D07 começar do zero (s2, lista), 17h D12 escrever a fala (s5, V3), 19h video_tela short jeans masculino (G3 "vídeos UGC", R$ 108 mil em 7 dias, estimado), 21h D06 postar todo dia (s4, V1). criar_variacoes funcionou de primeira (~4 min).
+
 ## 2026-12-11 (1º dia do teste do "+", entrega no Google Drive)
 - Sem viral (mediana dos últimos 10 fechados = 71 views; teto 3x ≈ 213; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - 09/12 fechou todo entre 69 e 78: D04 gancho 78 (8,5% de completion), D08 vídeo com IA 77, vídeo tapete (G1, o gancho original) 73 / 1 save, D01 começando 69. O G1 não se destacou: o gancho sozinho não explica a queda.
