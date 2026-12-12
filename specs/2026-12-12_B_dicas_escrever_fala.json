@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D12",
+ "titulo_post": "5 dicas pra escrever a fala do seu vídeo de TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1735206327883695530.jpg",
+     "assets/produtos/1738147236633347198.jpg",
+     "assets/produtos/1736759917976389307.jpg",
+     "assets/produtos/1736378523664746282.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra escrever a fala do seu vídeo de TikTok Shop!!",
+   "sub": "(pra não travar na hora de gravar)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734288351645239143.jpg"
+   },
+   "titulo": "1) Escreva do jeito que você fala",
+   "sub": "(frases curtas, como numa conversa, nada de anúncio)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735923576227071479.jpg"
+   },
+   "titulo": "2) Uma ideia por frase",
+   "sub": "(se precisa respirar no meio, a frase tá longa)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-12_short/s5.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Parta da fala de um vídeo que já vendeu",
+   "sub": "(esse app reescreve ela em versões novas, cena por cena)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738106471868171273.jpg"
+   },
+   "titulo": "4) Fale do problema antes do produto",
+   "sub": "(a pessoa precisa se ver no vídeo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734884693606893257.jpg"
+   },
+   "titulo": "5) Leia em voz alta antes de gravar",
+   "sub": "(o que trava na leitura trava no vídeo)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra escrever a fala do seu vídeo de TikTok Shop ✍️\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

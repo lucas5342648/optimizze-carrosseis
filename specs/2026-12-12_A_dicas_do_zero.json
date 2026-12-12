@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D07",
+ "titulo_post": "5 coisas que eu faria se começasse do zero no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733613147042514822.jpg",
+     "assets/produtos/1736378523664746282.jpg",
+     "assets/produtos/1734909824886146496.jpg",
+     "assets/produtos/1737811812863608396.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 coisas que eu faria se começasse do zero no TikTok Shop!!",
+   "sub": "(pra não perder os meses que eu perdi)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736759917976389307.jpg"
+   },
+   "titulo": "1) Começaria pelo produto, não pelo vídeo",
+   "sub": "(vídeo bonito de produto que ninguém compra não adianta)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735206327883695530.jpg"
+   },
+   "titulo": "2) Pegaria a estrutura, nunca o vídeo inteiro",
+   "sub": "(gancho, ordem e final de quem já vende)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-12_short/s2.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Olharia todo dia os vídeos que mais venderam",
+   "sub": "(esse app mostra a lista com as vendas da semana)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736787284307510441.jpg"
+   },
+   "titulo": "4) Postaria todo dia, mesmo sem vídeo perfeito",
+   "sub": "(quanto mais vídeo no ar, mais chance de um pegar)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738783183280047692.jpg"
+   },
+   "titulo": "5) Anotaria o que deu certo e repetiria",
+   "sub": "(o que funcionou uma vez merece outra tentativa)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 coisas que eu faria se começasse do zero no TikTok Shop 🚀\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
