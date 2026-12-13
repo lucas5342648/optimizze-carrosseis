@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-13 (3º dia do teste do "+")
+- Sem viral (mediana dos últimos 10 fechados = 69 views; teto 3x ≈ 207; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- 11/12 fechou (~36h): 12h D02 62 / 1 save / 4,6%, 17h D11 57 / 1 save, vídeo câmera (G4) 49. O 21h (D03) não foi postado.
+- 12/12 parcial (<20h): 12h D07 53 / 1 save / 5,7% (postado 12:30), 17h D12 46 (17:01), vídeo short jeans (G3) 43 (19:26). O 21h (D06) de novo não aparece: 2 de 2 dias do teste sem o post das 21h.
+- Placar parcial do "+" (6 posts): mediana ~51 views × rascunhos 28/11–09/12 mediana 74–80. Até agora o "+" está ABAIXO, não acima; nenhum passou de 62. Ainda faltam 4 dias, mas a hipótese "o TikTok segura post de app externo" não está se confirmando.
+- Nos posts pelo "+" a descrição continua só com as hashtags (sem o título): se o título ajuda na busca, vale lembrar o Lucas de colar a legenda inteira do Doc.
+- Hoje (pelo "+", via Drive): 12h D14 não perder tempo no começo (s4, V1), 17h D17 reaproveitar vídeo (s5, V3), 19h video_tela calça de trabalho masculina (G5 "usando um vídeo que já vendeu", R$ 87 mil em 7 dias, estimado), 21h D15 só com o celular (s6, dicas de gravação). criar_variacoes de primeira (~4 min).
+
 ## 2026-12-12 (2º dia do teste do "+")
 - Sem viral (mediana dos últimos 10 fechados = 69,5 views; teto 3x ≈ 210; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - 1º dia do "+" (11/12), parcial com 10–21h: 12h D02 59 views (postado 12:48), 17h D11 47 / 1 save (18:12), vídeo câmera (G4) 34 em ~11h (22:09). O 21h (D03) não aparece no analytics. Por enquanto o "+" está NO MESMO patamar dos rascunhos (59/47 em <24h × rascunhos que fechavam em 70–80): ainda sem sinal de destrava; reavaliar com 24h+.
