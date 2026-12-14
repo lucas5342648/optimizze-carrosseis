@@ -1,7 +1,7 @@
 # Aprendizados (mais recente no topo)
 
 ## 2026-12-14 (4º dia do teste do "+")
-- Sem viral (mediana dos últimos 10 = 60 views; teto 3x = 180; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Sem viral (mediana dos últimos 10 = 58,5 views; teto 3x ≈ 176; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - 12/12 fechou (~36h+): vídeo short jeans (G3) 75 views (melhor do teste até agora), D12 escrever a fala 62 / 1 save, D07 começar do zero 60 / 1 save / 6,4%. 11/12 fechado: 62 / 57 / 49.
 - 13/12 parcial (<24h): D14 51 (postado 12:50), D17 48 / 7,3% (16:52), vídeo calça de trabalho (G5) 46 / 1 comment (20:08). O 21h (D15) de novo não aparece: 3 de 3 dias do teste sem o post das 21h.
 - Placar do "+" (6 posts fechados de 11–12/12): mediana 61 views, máx. 75, 4 saves no total × rascunhos 24/11–09/12 mediana 74. Ainda ABAIXO dos rascunhos; a hipótese "app externo segura o alcance" segue sem sinal a favor. Faltam 14–17/12; comparação final em 18/12.
