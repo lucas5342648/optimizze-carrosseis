@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D18",
+ "titulo_post": "5 dicas pra afiliados usarem IA no TikTok Shop sem parecer robô",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1731495343312504115.jpg",
+     "assets/produtos/1733613147042514822.jpg",
+     "assets/produtos/1734288351645239143.jpg",
+     "assets/produtos/1736378523664746282.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra afiliados usarem IA no TikTok Shop sem parecer robô!!",
+   "sub": "(o vídeo ainda tem que parecer de gente)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737811812863608396.jpg"
+   },
+   "titulo": "1) Comece por um vídeo que já vendeu",
+   "sub": "(a IA trabalha melhor com uma base boa)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734592305918674518.jpg"
+   },
+   "titulo": "2) Fale do seu jeito",
+   "sub": "(adapte a fala pro jeito que você conversa)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-14_coala/s7_prompts.jpg",
+    "brilho": 0.4,
+    "y": 0
+   },
+   "titulo": "3) Use um prompt pra cada cena",
+   "sub": "(esse app monta o prompt de cada cena do vídeo)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731466119556400625.jpg"
+   },
+   "titulo": "4) Misture cena de IA com cena real",
+   "sub": "(o produto de verdade na mão passa confiança)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733323140776560249.jpg"
+   },
+   "titulo": "5) Revise antes de postar",
+   "sub": "(corte o que soar artificial ou exagerado)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados usarem IA no TikTok Shop sem parecer robô 🤖\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
