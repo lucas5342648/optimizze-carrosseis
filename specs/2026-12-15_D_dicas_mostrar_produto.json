@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D21",
+ "titulo_post": "5 dicas pra mostrar o produto do jeito certo no TikTok Shop",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733523417084036468.jpg",
+     "assets/produtos/1734288351645239143.jpg",
+     "assets/produtos/1734522299667088982.jpg",
+     "assets/produtos/1731495343312504115.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra mostrar o produto do jeito certo no TikTok Shop!!",
+   "sub": "(quem assiste precisa entender em segundos)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734543542749267022.jpg"
+   },
+   "titulo": "1) Produto na mão logo no começo",
+   "sub": "(nada de enrolar antes de mostrar)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732669786716473222.jpg"
+   },
+   "titulo": "2) Mostre o uso, não só a embalagem",
+   "sub": "(a pessoa quer se ver usando)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-15_monitor/s6.jpg",
+    "brilho": 0.4,
+    "y": 0
+   },
+   "titulo": "3) Planeje cada cena antes de gravar",
+   "sub": "(esse app te dá as dicas de gravação de cada vídeo)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732573219489089229.jpg"
+   },
+   "titulo": "4) Mostre um detalhe de perto",
+   "sub": "(textura, tamanho, acabamento)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736759917976389307.jpg"
+   },
+   "titulo": "5) Fale como se fosse pra um amigo",
+   "sub": "(sem cara de propaganda)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra mostrar o produto do jeito certo no TikTok Shop 👀\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
