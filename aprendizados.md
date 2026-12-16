@@ -7,6 +7,8 @@
 - Placar do "+" (11 posts fechados de 11-14/12): mediana 69 views, máx. 96, 5 saves × rascunhos 24/11-09/12 mediana 80,5 (46 posts, valores atuais do histórico; o manual cita 74, medido em 10/12), máx. 141. Continua abaixo, mas a distância caiu: os posts ainda sobem uns 10 views depois de 36h, então em 18/12 comparar com a mesma idade.
 - No "+", por formato: dicas mediana 69 (7 posts) × video_tela 61 (4 posts, de 50 a 96). Amostra pequena.
 - Hoje (pelo "+", via Drive): 12h D22 não desistir (s2, lista), 17h D23 gravar vários de uma vez (s5, V3), 19h video_tela colchão inflável (G8 "em poucos minutos", R$ 254 mil em 7 dias, estimado, casa/camping), 21h D24 por que o vídeo não vendeu (s4, V1). criar_variacoes de primeira (~4 min).
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo, depois da rotina das 08:16. Só conferência: Drive completo (4 pastas), Zernio sem nada agendado; nada recriado.
+- RESSALVA pra 18/12: no Zernio, 12 dos 13 posts do "+" aparecem só com as hashtags e 1 sem legenda nenhuma (a frase da legenda não aparece; nos carrosséis pode ter ido no campo de título, que o Zernio talvez não mostre). Os rascunhos levavam a frase. Então "+" × rascunho compara também legenda diferente, e os 5 vídeos saíram sem o "Comenta TTS" na legenda.
 
 ## 2026-12-15 (5º dia do teste do "+")
 - Sem viral (mediana dos últimos 10 = 59 views; teto 3x ≈ 177; nenhum perto de 2.000). Segue 5 dicas + video_tela.
