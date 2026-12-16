@@ -1,5 +1,13 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-16 (6º dia do teste do "+")
+- Sem viral (mediana dos últimos 10 fechados = 69 views; teto 3x = 207; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- 14/12 fechou: D16 estudar vídeos (12h, sem legenda nem hashtags) 86 views, 0 saves, o melhor carrossel do teste; vídeo kit Coala (G6) 50, o pior. 13/12 continuou subindo: D14 69, D17 69, vídeo calça de trabalho 70 / 1 save / 1 comment. Vídeo short jeans (G3) 96: segue o melhor do teste.
+- 15/12 parcial (<24h): carrossel das 12h (D19) 57 em ~15h (12:35); vídeo monitor (G7) 17 em ~4h (postado 22:51, quase 4h depois do horário). 17h (D20) e 21h (D21) não aparecem: 5 de 5 dias do teste sem o post das 21h.
+- Placar do "+" (11 posts fechados de 11-14/12): mediana 69 views, máx. 96, 5 saves × rascunhos 24/11-09/12 mediana 80,5 (46 posts, valores atuais do histórico; o manual cita 74, medido em 10/12), máx. 141. Continua abaixo, mas a distância caiu: os posts ainda sobem uns 10 views depois de 36h, então em 18/12 comparar com a mesma idade.
+- No "+", por formato: dicas mediana 69 (7 posts) × video_tela 61 (4 posts, de 50 a 96). Amostra pequena.
+- Hoje (pelo "+", via Drive): 12h D22 não desistir (s2, lista), 17h D23 gravar vários de uma vez (s5, V3), 19h video_tela colchão inflável (G8 "em poucos minutos", R$ 254 mil em 7 dias, estimado, casa/camping), 21h D24 por que o vídeo não vendeu (s4, V1). criar_variacoes de primeira (~4 min).
+
 ## 2026-12-15 (5º dia do teste do "+")
 - Sem viral (mediana dos últimos 10 = 59 views; teto 3x ≈ 177; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - 13/12 fechou (~36h+): vídeo calça de trabalho (G5) 60 / 1 save / 1 comment, D14 58, D17 57 / 7,8%. O vídeo short jeans (G3, 12/12) continuou subindo: 75 → 92, o melhor do teste (0 saves).
