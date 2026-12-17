@@ -8,6 +8,7 @@
 - Por formato no "+": dicas mediana 65,5 (8 posts) × video_tela 52 (5 posts). Amostra pequena.
 - Hoje (pelo "+", via Drive): 12h D25 hábitos (s4, V1), 17h D27 gravar em casa (s6; 107 views em 06/12), 19h video_tela kit Wella (G9 "Do zero ao vídeo pronto", R$ 385 mil em 7 dias, estimado, beleza), 21h D26 testar produtos (s2, lista; o mais fraco dos 3 na 1ª vez, posto no horário que não tem saído). criar_variacoes de primeira.
 - AMANHÃ (18/12): comparação final, com posts da mesma idade.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo, depois da rotina das 08:16. Só conferência: Drive completo (4 pastas), prévias ok, Zernio sem nada agendado; nada recriado. O texto dela ainda manda publicar direto às 12/19/21h: avisei o Lucas pra pausar.
 
 ## 2026-12-16 (6º dia do teste do "+")
 - Sem viral (mediana dos últimos 10 fechados = 69 views; teto 3x = 207; nenhum perto de 2.000). Segue 5 dicas + video_tela.
