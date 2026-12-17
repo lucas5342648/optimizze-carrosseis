@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D27",
+ "titulo_post": "5 dicas pra afiliados gravarem vídeo em casa pro TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1736378523664746282.jpg",
+     "assets/produtos/1734909826049082982.jpg",
+     "assets/produtos/1731459249637131912.jpg",
+     "assets/produtos/1731495343312504115.jpg"
+    ],
+    "cor": "#f3e9e4"
+   },
+   "titulo": "5 dicas pra afiliados gravarem vídeo em casa pro TikTok Shop!!",
+   "sub": "(sem estúdio e sem equipamento caro)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731459249637131912.jpg"
+   },
+   "titulo": "1) Grave perto da janela",
+   "sub": "(luz natural de frente pra você e pro produto)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736378523664746282.jpg"
+   },
+   "titulo": "2) Arrume o fundo antes de gravar",
+   "sub": "(nada de bagunça disputando a atenção)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-17_wella/s6.jpg",
+    "brilho": 0.4,
+    "y": 0
+   },
+   "titulo": "3) Siga dicas de gravação do vídeo",
+   "sub": "(esse app te dá as dicas de gravação de cada vídeo)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731466119556400625.jpg"
+   },
+   "titulo": "4) Apoie o celular em algo firme",
+   "sub": "(uma pilha de livros já resolve)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734909826049082982.jpg"
+   },
+   "titulo": "5) Grave num lugar silencioso",
+   "sub": "(áudio ruim faz a pessoa passar o vídeo)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados gravarem vídeo em casa pro TikTok Shop 🏠\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

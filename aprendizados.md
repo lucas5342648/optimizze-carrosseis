@@ -1,5 +1,14 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-17 (7º e último dia do teste do "+")
+- Sem viral (mediana dos últimos 10 fechados = 70,5 views; teto 3x ≈ 211; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- 16/12 parcial (<24h): carrossel das 17h (D23, postado 17:33) 81 views, o mais rápido do teste até agora; 12h (D22, postado 14:32) 49; vídeo colchão (G8, 19:46) 50 / 1 save. O 21h (D24) não aparece: 6 de 6 dias sem o post das 21h. Casamento feito pelo horário (o Zernio só mostra hashtags).
+- 15/12 (D19 com ~45h; vídeo com ~34h): D19 61, vídeo monitor (G7) 45, o pior do teste. 14/12: D16 86, vídeo Coala 52.
+- Placar do "+" (13 posts de 11-15/12): mediana 62 views, máx. 96, 5 saves × rascunhos 24/11-10/12 mediana 80 (47 posts), máx. 141. Continua ABAIXO dos rascunhos; a hipótese "app externo segura o alcance" segue sem sinal a favor. Ressalva: os posts do "+" são mais novos e a legenda saiu diferente (só hashtags).
+- Por formato no "+": dicas mediana 65,5 (8 posts) × video_tela 52 (5 posts). Amostra pequena.
+- Hoje (pelo "+", via Drive): 12h D25 hábitos (s4, V1), 17h D27 gravar em casa (s6; 107 views em 06/12), 19h video_tela kit Wella (G9 "Do zero ao vídeo pronto", R$ 385 mil em 7 dias, estimado, beleza), 21h D26 testar produtos (s2, lista; o mais fraco dos 3 na 1ª vez, posto no horário que não tem saído). criar_variacoes de primeira.
+- AMANHÃ (18/12): comparação final, com posts da mesma idade.
+
 ## 2026-12-16 (6º dia do teste do "+")
 - Sem viral (mediana dos últimos 10 fechados = 69 views; teto 3x = 207; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - 14/12 fechou: D16 estudar vídeos (12h, sem legenda nem hashtags) 86 views, 0 saves, o melhor carrossel do teste; vídeo kit Coala (G6) 50, o pior. 13/12 continuou subindo: D14 69, D17 69, vídeo calça de trabalho 70 / 1 save / 1 comment. Vídeo short jeans (G3) 96: segue o melhor do teste.
