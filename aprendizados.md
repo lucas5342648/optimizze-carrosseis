@@ -9,6 +9,7 @@
 - CONCLUSÃO: postar pelo "+" NÃO destravou o alcance (ficou ~14% abaixo dos rascunhos e muito longe dos ~420 de set-out). A hipótese "o TikTok segura post de app externo" não se confirmou: a queda desde 30/10 não vem da forma de postar. Ressalva: no "+" a legenda saiu só com hashtags (menos saves/comments) e o 21h nunca saiu.
 - Próximo passo é do Lucas (mandei as opções em 18/12). Até ele responder, sigo entregando no Drive (sem criar nada no Zernio).
 - Hoje (pelo "+", via Drive): 12h D28 iniciantes não errarem (s2, lista), 17h D29 mais vídeos em menos tempo (s7_prompts), 19h video_tela kit conjunto masculino gola cubana + bermuda (G10 "Não sabe o que gravar?", R$ 168 mil em 7 dias, estimado, moda masculina), 21h D30 vídeos que não saem do lugar (s5, V3). criar_variacoes de primeira (~3 min).
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (3º dia seguido), depois da rotina das 08:16. Só conferência: Drive completo (4 pastas com mídia + Legenda), Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-17 (7º e último dia do teste do "+")
 - Sem viral (mediana dos últimos 10 fechados = 70,5 views; teto 3x ≈ 211; nenhum perto de 2.000). Segue 5 dicas + video_tela.
