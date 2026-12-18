@@ -1,5 +1,15 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-18 (RESULTADO FINAL do teste do "+", 11-17/12)
+- Sem viral (mediana dos últimos 10 = 69 views; teto 3x ≈ 207; nenhum perto de 2.000). Segue 5 dicas + video_tela.
+- Postados pelo "+": 17 dos 28 planejados (12h 7/7, 17h 4/7, 19h 6/7, 21h 0/7). Em 17/12 só o 12h (D25) saiu: 69 views em ~23h.
+- "+" (17 posts): mediana 69 views, máx. 105 (D23, 16/12 17h), mín. 46 (vídeo monitor, 15/12), só 1 acima de 100; 6 saves (0,35/post), 1 comment.
+- Rascunhos 24/11-10/12 (47 posts, valores de hoje): mediana 80, máx. 142, 8 acima de 100; 33 saves (0,70/post), 11 comments. App de set-out (manual): mediana ~420.
+- Por formato no "+": dicas mediana 69 (11 posts), video_tela 61 (6). Nos rascunhos: dicas 82, video_tela 78.
+- CONCLUSÃO: postar pelo "+" NÃO destravou o alcance (ficou ~14% abaixo dos rascunhos e muito longe dos ~420 de set-out). A hipótese "o TikTok segura post de app externo" não se confirmou: a queda desde 30/10 não vem da forma de postar. Ressalva: no "+" a legenda saiu só com hashtags (menos saves/comments) e o 21h nunca saiu.
+- Próximo passo é do Lucas (mandei as opções em 18/12). Até ele responder, sigo entregando no Drive (sem criar nada no Zernio).
+- Hoje (pelo "+", via Drive): 12h D28 iniciantes não errarem (s2, lista), 17h D29 mais vídeos em menos tempo (s7_prompts), 19h video_tela kit conjunto masculino gola cubana + bermuda (G10 "Não sabe o que gravar?", R$ 168 mil em 7 dias, estimado, moda masculina), 21h D30 vídeos que não saem do lugar (s5, V3). criar_variacoes de primeira (~3 min).
+
 ## 2026-12-17 (7º e último dia do teste do "+")
 - Sem viral (mediana dos últimos 10 fechados = 70,5 views; teto 3x ≈ 211; nenhum perto de 2.000). Segue 5 dicas + video_tela.
 - 16/12 parcial (<24h): carrossel das 17h (D23, postado 17:33) 81 views, o mais rápido do teste até agora; 12h (D22, postado 14:32) 49; vídeo colchão (G8, 19:46) 50 / 1 save. O 21h (D24) não aparece: 6 de 6 dias sem o post das 21h. Casamento feito pelo horário (o Zernio só mostra hashtags).
