@@ -5,6 +5,7 @@
 - 17/12: só o 12h (D25) saiu pelo +, fechou em 85 views (subiu de 69). 18/12: só o 17h (D29) apareceu, 65 views em ~16h (postado 17:08); 12h, 19h e 21h de 18/12 não aparecem. Nos últimos 2 dias saiu 1 post por dia dos 4 entregues.
 - Melhor da semana: D23 gravar vários de uma vez (16/12 17h) 116 views. Pior: vídeo monitor (15/12) 46. D23 subiu de 105 pra 116 depois de 48h: carrossel de "fazer em lote" segue o tema mais forte.
 - Hoje (pelo "+", via Drive): 12h D13 fim de ano (s2, lista; tema de época, a 6 dias do Natal), 17h D32 o que gravar hoje (s5, V3; 95 views na 1ª vez), 19h video_tela guarda-sol gigante (G11 "sem começar do zero", R$ 45 mil em 7 dias, estimado, verão/praia), 21h D31 perder a vergonha de gravar (s4, V1). Prints da dica 3 com brilho 0,22 (0,4 deixava o texto do app brigando com o título). criar_variacoes de primeira (~3 min).
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (4º dia seguido), depois da rotina das 08:16. Só conferência: Drive completo (4 pastas com mídia + Legenda), Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-18 (RESULTADO FINAL do teste do "+", 11-17/12)
 - Sem viral (mediana dos últimos 10 = 69 views; teto 3x ≈ 207; nenhum perto de 2.000). Segue 5 dicas + video_tela.
