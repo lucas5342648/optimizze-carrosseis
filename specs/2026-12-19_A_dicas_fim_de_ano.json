@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D13",
+ "titulo_post": "5 dicas pra aproveitar o fim de ano no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1739035306433217956.jpg",
+     "assets/produtos/1732560257984071148.jpg",
+     "assets/produtos/1735475389498230034.jpg",
+     "assets/produtos/1734592305918674518.jpg"
+    ],
+    "cor": "#e9ecef"
+   },
+   "titulo": "5 dicas pra aproveitar o fim de ano no TikTok Shop!!",
+   "sub": "(a época dos presentes tá aí)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733521897141864119.jpg"
+   },
+   "titulo": "1) Divulgue produtos que viram presente",
+   "sub": "(em dezembro a pessoa compra pensando em alguém)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731852941598754568.jpg"
+   },
+   "titulo": "2) Poste todo dia até a virada",
+   "sub": "(Natal e Ano Novo ainda movimentam as compras)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-19_guardasol/s2.jpg",
+    "brilho": 0.22,
+    "y": 0
+   },
+   "titulo": "3) Veja o que já tá vendendo essa semana",
+   "sub": "(esse app mostra os vídeos que mais vendem agora)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737745656757978709.jpg"
+   },
+   "titulo": "4) Mostre o produto como presente",
+   "sub": "(embrulhado, na caixa, sendo entregue)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738293188657775625.jpg"
+   },
+   "titulo": "5) Fale do prazo de entrega",
+   "sub": "(chegar antes do Natal pesa na decisão)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra aproveitar o fim de ano no TikTok Shop 🎁\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
