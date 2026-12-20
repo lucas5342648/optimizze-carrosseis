@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D33",
+ "titulo_post": "5 dicas pra fazer o mesmo produto render vários vídeos no TikTok Shop",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738293188657775625.jpg",
+     "assets/produtos/1732706753124861004.jpg",
+     "assets/produtos/1731459249637131912.jpg",
+     "assets/produtos/1733384107331323544.jpg"
+    ],
+    "cor": "#e9ecef"
+   },
+   "titulo": "5 dicas pra fazer o mesmo produto render vários vídeos no TikTok Shop!!",
+   "sub": "(sem repetir o mesmo vídeo)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1734543542749267022.jpg"
+   },
+   "titulo": "1) Mude o começo e mantenha o resto",
+   "sub": "(um gancho novo já vira outro vídeo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736743088595371163.jpg"
+   },
+   "titulo": "2) Grave em outro canto da casa",
+   "sub": "(cenário novo, vídeo novo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-20_coturno/s4.jpg",
+    "brilho": 0.15,
+    "y": 0
+   },
+   "titulo": "3) Faça versões com outro contexto",
+   "sub": "(esse app cria variações do mesmo vídeo)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731466119556400625.jpg"
+   },
+   "titulo": "4) Fale com outro tipo de comprador",
+   "sub": "(quem usa no dia a dia, quem compra de presente)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737811812863608396.jpg"
+   },
+   "titulo": "5) Poste em horários diferentes",
+   "sub": "(veja quando seu público responde mais)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra fazer o mesmo produto render vários vídeos no TikTok Shop 🔁\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
