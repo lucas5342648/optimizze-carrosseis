@@ -5,6 +5,7 @@
 - 19/12: saíram 2 dos 4 pelo "+", os dois carrosséis. 12h D13 fim de ano (postado 13:22) só 22 views em ~19h, o pior desde o começo do teste: tema de época não puxou. Um carrossel postado 19:17 tem 69 views em ~13h; casado com o 17h (D32), por ser carrossel (o vídeo guarda-sol e o 21h não aparecem). Não dá pra confirmar qual dos dois foi sem ver a capa.
 - Números que ainda sobem: D23 (16/12 17h) 116 → 122, segue o melhor do "+"; D25 (17/12) 85 → 92; D29 (18/12) 65 → 73. "+" acumulado (20 posts com número): mediana 71, máx. 122.
 - Hoje repeti os 2 temas de dicas que mais deram view em 2 rodadas (D08 vídeo com IA: 108/97; D04 gancho: 67/81) + D33 (nunca medido) no 17h. Vídeo: coturno masculino (R$ 132 mil em 7 dias, estimado; o card do app arredonda 131,7 pra 132, então o texto acompanha o card), gancho G12 (1º uso).
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (5º dia seguido), depois da rotina das 08:16. Só conferência: Drive completo (4 pastas com mídia + Legenda), Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-19
 - Sem viral (mediana dos últimos 10 = 70,5 views; teto 3x ≈ 211; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (sem resposta do Lucas sobre o teste ainda).
