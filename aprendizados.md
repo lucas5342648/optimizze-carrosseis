@@ -6,6 +6,7 @@
 - O VÍDEO das 19h não aparece desde 16/12 (17, 18, 19 e 20/12 sem vídeo) e o das 21h nunca apareceu. O que sai são os carrosséis de 12h e 17h.
 - Ainda sobem: D23 (16/12 17h) 122 → 124, melhor do "+"; D32 (19/12) 69 → 83; D25 92 → 95. Pior: D13 fim de ano (19/12) 26. "+" acumulado (22 posts): mediana 71,5; dicas 74 (16 posts) × video_tela 62 (6 posts).
 - Hoje: 12h D01 começando (s2), 17h D10 sem cara de anúncio (s6; nunca postado nas 2 vezes, por isso foi pro 17h), 19h video_tela bolsa tote feminina (G13 "em 5 passos", o gancho do melhor vídeo, 142 views; R$ 91 mil em 7 dias, estimado), 21h D05 sem aparecer (s4). criar_variacoes de primeira (~3 min).
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (6º dia seguido), depois da rotina das 08:16. Só conferência: Drive completo (4 pastas com mídia + Legenda), links raw no ar, prévias ok, Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-20
 - Sem viral (mediana dos últimos 10 = 71 views; teto 3x ≈ 213; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas sobre o resultado do teste).
