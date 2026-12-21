@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D10",
+ "titulo_post": "5 dicas pro seu vídeo de TikTok Shop não ter cara de anúncio",
+ "horario": "17:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733954578958156852.jpg",
+     "assets/produtos/1738106471868171273.jpg",
+     "assets/produtos/1735206327883695530.jpg",
+     "assets/produtos/1731361101987153424.jpg"
+    ],
+    "cor": "#f1e6e4"
+   },
+   "titulo": "5 dicas pro seu vídeo de TikTok Shop não ter cara de anúncio!!",
+   "sub": "(é isso que faz a pessoa passar o vídeo)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737911808223380577.jpg"
+   },
+   "titulo": "1) Fale como se mandasse um áudio pra um amigo",
+   "sub": "(voz de locutor faz a pessoa pular)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731850466850539168.jpg"
+   },
+   "titulo": "2) Use o produto de verdade, na sua rotina",
+   "sub": "(na cozinha, no quarto, no trabalho)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-21_bolsa/s6.jpg",
+    "brilho": 0.22,
+    "y": 0
+   },
+   "titulo": "3) Siga as dicas de gravação antes de ligar a câmera",
+   "sub": "(esse app me dá as dicas de cada vídeo)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738522680041637396.jpg"
+   },
+   "titulo": "4) Mostre o problema antes do produto",
+   "sub": "(primeiro a dor, depois a solução)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737988548253287699.jpg"
+   },
+   "titulo": "5) Feche com uma frase curta",
+   "sub": "(sem discurso de vendedor no final)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pro seu vídeo de TikTok Shop não ter cara de anúncio 🎬\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

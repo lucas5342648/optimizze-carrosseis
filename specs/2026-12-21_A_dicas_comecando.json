@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D01",
+ "titulo_post": "5 dicas para afiliados de TikTok Shop que estão começando",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738522680041637396.jpg",
+     "assets/produtos/1731850466850539168.jpg",
+     "assets/produtos/1731782218529670752.jpg",
+     "assets/produtos/1738759678595466357.jpg"
+    ],
+    "cor": "#efe9e1"
+   },
+   "titulo": "5 dicas para afiliados de TikTok Shop que estão começando!!",
+   "sub": "(o que eu faria no seu lugar hoje)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733357883285865800.jpg"
+   },
+   "titulo": "1) Escolha 1 nicho e fique nele no primeiro mês",
+   "sub": "(o algoritmo aprende pra quem mostrar você)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731633125188798011.jpg"
+   },
+   "titulo": "2) Poste todo dia, mesmo que seja simples",
+   "sub": "(constância vale mais que vídeo perfeito)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-21_bolsa/s2.jpg",
+    "brilho": 0.22,
+    "y": 0
+   },
+   "titulo": "3) Veja o que está vendendo antes de gravar",
+   "sub": "(esse app mostra os vídeos que mais faturaram na semana)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738738216093255077.jpg"
+   },
+   "titulo": "4) Capriche nos 3 primeiros segundos",
+   "sub": "(é ali que a pessoa decide se fica)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737294291945882795.jpg"
+   },
+   "titulo": "5) Dê tempo pros primeiros 30 vídeos",
+   "sub": "(é com eles que você aprende o que funciona)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas para afiliados de TikTok Shop que estão começando 🚀\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
