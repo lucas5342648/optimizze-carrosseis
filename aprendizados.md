@@ -1,5 +1,12 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-21
+- Sem viral (mediana dos últimos 10 = 72 views; teto 3x = 216; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
+- 20/12: saíram 2 dos 4 pelo "+", os dois carrosséis, parciais: 13:49 com 61 views / 1 comment em ~17h (casado com o 12h, D08) e 18:54 com 66 / 1 save em ~12h (casado com o 17h, D33). Casamento pelo horário: o Zernio só mostra as hashtags e a miniatura do TikTok não abre daqui.
+- O VÍDEO das 19h não aparece desde 16/12 (17, 18, 19 e 20/12 sem vídeo) e o das 21h nunca apareceu. O que sai são os carrosséis de 12h e 17h.
+- Ainda sobem: D23 (16/12 17h) 122 → 124, melhor do "+"; D32 (19/12) 69 → 83; D25 92 → 95. Pior: D13 fim de ano (19/12) 26. "+" acumulado (22 posts): mediana 71,5; dicas 74 (16 posts) × video_tela 62 (6 posts).
+- Hoje: 12h D01 começando (s2), 17h D10 sem cara de anúncio (s6; nunca postado nas 2 vezes, por isso foi pro 17h), 19h video_tela bolsa tote feminina (G13 "em 5 passos", o gancho do melhor vídeo, 142 views; R$ 91 mil em 7 dias, estimado), 21h D05 sem aparecer (s4). criar_variacoes de primeira (~3 min).
+
 ## 2026-12-20
 - Sem viral (mediana dos últimos 10 = 71 views; teto 3x ≈ 213; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas sobre o resultado do teste).
 - 19/12: saíram 2 dos 4 pelo "+", os dois carrosséis. 12h D13 fim de ano (postado 13:22) só 22 views em ~19h, o pior desde o começo do teste: tema de época não puxou. Um carrossel postado 19:17 tem 69 views em ~13h; casado com o 17h (D32), por ser carrossel (o vídeo guarda-sol e o 21h não aparecem). Não dá pra confirmar qual dos dois foi sem ver a capa.
