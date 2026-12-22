@@ -1,5 +1,12 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-22
+- Sem viral (mediana dos últimos 10 = 74,5 views; teto 3x ≈ 224; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
+- 21/12: NENHUM dos 4 entregues apareceu. O que saiu foi um vídeo próprio do Lucas às 20:37 (86 s, legenda "Esse vídeo é para você afiliado do TiktokShop"), 53 views / 1 save em ~12h: fora da rotina, não entra no historico.csv, mas é o 1º vídeo dele (não gerado aqui) desde o começo do "+". Comparar com os nossos quando fechar 48h.
+- 20/12 fechando: D33 mesmo produto (17h) 66 → 89 e D08 vídeo com IA (12h) 61 → 74. D33 e D32 (88) são os melhores carrosséis desde 18/12; D23 (124) segue o topo do "+". Pior: D13 fim de ano, 26.
+- "+" acumulado (22 posts com número): mediana 73,5; dicas 75 (16) × video_tela 62 (6). O vídeo das 19h não aparece desde 16/12 (6 dias) e o das 21h nunca: na prática o Lucas posta 0–2 carrosséis por dia.
+- Hoje: 12h D02 vários vídeos por dia (s4; 113 na 1ª vez, o melhor dos 2), 17h D12 escrever a fala (s5), 19h video_tela kit bermudas dry fit (G14, R$ 186 mil em 7 dias, estimado), 21h D03 escolher produto (s2). criar_variacoes ~5 min.
+
 ## 2026-12-21
 - Sem viral (mediana dos últimos 10 = 72 views; teto 3x = 216; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
 - 20/12: saíram 2 dos 4 pelo "+", os dois carrosséis, parciais: 13:49 com 61 views / 1 comment em ~17h (casado com o 12h, D08) e 18:54 com 66 / 1 save em ~12h (casado com o 17h, D33). Casamento pelo horário: o Zernio só mostra as hashtags e a miniatura do TikTok não abre daqui.
