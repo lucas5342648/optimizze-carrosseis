@@ -1,0 +1,71 @@
+{
+ "estilo": "dicas",
+ "tema": "D02",
+ "titulo_post": "5 dicas pra fazer vários vídeos por dia no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1738293188657775625.jpg",
+     "assets/produtos/1734418817503561090.jpg",
+     "assets/produtos/1731495343312504115.jpg",
+     "assets/produtos/1738759678595466357.jpg"
+    ],
+    "cor": "#efe9e1"
+   },
+   "titulo": "5 dicas pra fazer vários vídeos por dia no TikTok Shop!!",
+   "sub": "(o que eu queria ter sabido quando comecei)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737811812863608396.jpg"
+   },
+   "titulo": "1) Separe 1 dia só pra gravar a semana inteira",
+   "sub": "(grava 5 ou 6 produtos de uma vez e só posta nos outros dias)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738166594892563640.jpg"
+   },
+   "titulo": "2) Não comece do zero: parta de um vídeo que já vendeu",
+   "sub": "(o gancho, a ordem e o final já foram testados por alguém)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-22_bermudas/s4.jpg",
+    "brilho": 0.22,
+    "y": 0
+   },
+   "titulo": "3) Transforme 1 vídeo que já vendeu em 3 vídeos novos",
+   "sub": "(esse app monta as 3 versões, cena por cena)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735475389498230034.jpg"
+   },
+   "titulo": "4) Grave POV: só as mãos e o produto",
+   "sub": "(sem precisar aparecer, montar cenário ou se arrumar)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731361101987153424.jpg"
+   },
+   "titulo": "5) Poste o mesmo vídeo com ganchos diferentes",
+   "sub": "(testa e vê qual traz mais resultado)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra fazer vários vídeos por dia no TikTok Shop 🎥\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
