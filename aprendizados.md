@@ -6,6 +6,7 @@
 - 20/12 fechando: D33 mesmo produto (17h) 66 → 89 e D08 vídeo com IA (12h) 61 → 74. D33 e D32 (88) são os melhores carrosséis desde 18/12; D23 (124) segue o topo do "+". Pior: D13 fim de ano, 26.
 - "+" acumulado (22 posts com número): mediana 73,5; dicas 75 (16) × video_tela 62 (6). O vídeo das 19h não aparece desde 16/12 (6 dias) e o das 21h nunca: na prática o Lucas posta 0–2 carrosséis por dia.
 - Hoje: 12h D02 vários vídeos por dia (s4; 113 na 1ª vez, o melhor dos 2), 17h D12 escrever a fala (s5), 19h video_tela kit bermudas dry fit (G14, R$ 186 mil em 7 dias, estimado), 21h D03 escolher produto (s2). criar_variacoes ~5 min.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (7º dia seguido), depois da rotina principal. Só conferência: Drive completo (4 pastas: 6 imagens + Legenda nos carrosséis, video.mp4 + Legenda no vídeo), links raw no ar, Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-21
 - Sem viral (mediana dos últimos 10 = 72 views; teto 3x = 216; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
