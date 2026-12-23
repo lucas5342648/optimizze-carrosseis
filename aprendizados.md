@@ -5,6 +5,7 @@
 - 22/12: NENHUM dos 4 entregues apareceu (2º dia seguido sem post da rotina). Saiu de novo um vídeo próprio do Lucas às 19:47 ("Esse vídeo é para você afiliado de TiktokShop!!!"), 54 views / 3 saves em ~12h; o de 21/12 fechou ~36h com 59 views / 1 save. Os vídeos próprios dele estão na mesma faixa dos nossos (~55-90), com mais saves por view.
 - 20/12 fechando: D08 vídeo com IA 74 → 80 (3ª rodada: 108/97/80, segue forte), D33 mesmo produto 89 → 90. "+" acumulado (22 posts com número): mediana 74; dicas 76 (16) × video_tela 62 (6).
 - Hoje: 12h D09 nunca ficar sem ideia (s5, V3), 17h D07 começar do zero (s2, lista; 62 na 1ª medida), 19h video_tela carrinho de controle remoto 360º (G15, R$ 57 mil em 7 dias, estimado; brinquedo na véspera de Natal), 21h D06 postar todo dia (s4, V1). criar_variacoes ~4 min.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (8º dia seguido), depois da rotina principal. Só conferência: Drive completo (4 pastas: 6 imagens + Legenda nos carrosséis, video.mp4 + Legenda no vídeo), 19 links raw no ar, Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-22
 - Sem viral (mediana dos últimos 10 = 74,5 views; teto 3x ≈ 224; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
