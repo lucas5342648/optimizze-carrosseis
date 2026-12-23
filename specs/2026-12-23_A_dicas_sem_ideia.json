@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D09",
+ "titulo_post": "5 dicas pra afiliados nunca ficarem sem ideia de vídeo no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1731850466850539168.jpg",
+     "assets/produtos/1738759678595466357.jpg",
+     "assets/produtos/1735720222632806286.jpg",
+     "assets/produtos/1738522680041637396.jpg"
+    ],
+    "cor": "#e6ebef"
+   },
+   "titulo": "5 dicas pra afiliados nunca ficarem sem ideia de vídeo no TikTok Shop!!",
+   "sub": "(salva pra quando travar)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733357883285865800.jpg"
+   },
+   "titulo": "1) Comece pelos vídeos que mais venderam na semana",
+   "sub": "(a ideia já está validada, falta a sua versão)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731782218529670752.jpg"
+   },
+   "titulo": "2) Troque o cenário: casa, trabalho, rua",
+   "sub": "(o mesmo produto rende vários vídeos)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-23_carrinho/s5.jpg",
+    "brilho": 0.33
+   },
+   "titulo": "3) Peça variações de um vídeo que já vendeu",
+   "sub": "(esse app me devolve 3 versões com ganchos diferentes)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737223319057893016.jpg"
+   },
+   "titulo": "4) Transforme comentários em vídeo",
+   "sub": "(a dúvida de um é a dúvida de muitos)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738783183280047692.jpg"
+   },
+   "titulo": "5) Anote toda ideia na hora",
+   "sub": "(no bloco de notas do celular mesmo)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados nunca ficarem sem ideia de vídeo no TikTok Shop 🧠\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
