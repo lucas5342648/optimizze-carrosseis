@@ -5,6 +5,7 @@
 - 23/12: de novo NENHUM dos 4 entregues apareceu (3º dia seguido). Saíram 2 vídeos próprios do Lucas ("Esse vídeo é para você afiliado..."), às 18:44 e 22:05, com 11 views cada em ~10-14h; o de 22/12 fechou ~36h com 68 views / 4 saves (melhor taxa de saves da conta no mês). Ele parece ter trocado nossos posts pelos vídeos dele desde 21/12.
 - Números que ainda sobem: D08 vídeo com IA (20/12) 80 → 83; D19 (15/12) 75 → 76. "+" acumulado (22 posts com número): mediana 74, máx. 124 (D23); dicas 76,5 (16) × video_tela 62 (6).
 - Hoje: 12h D14 não perder tempo no começo (s4, V1; 79 na última vez), 17h D17 reaproveitar vídeo que deu certo (s5, V3; 77), 19h video_tela calça tática cargo (G1, R$ 129 mil em 7 dias, estimado; o card arredonda 1.765 vendas pra "2 mil"), 21h D15 só com o celular (s6). Prints da dica 3 com brilho 0,22. criar_variacoes ~4 min.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (9º dia seguido), depois da rotina principal. Só conferência: Drive completo (4 pastas: 6 imagens + Legenda nos carrosséis, video.mp4 + Legenda no vídeo), 19 links raw no ar, Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-23
 - Sem viral (mediana dos últimos 10 com número = 77,5 views; teto 3x ≈ 232; máx. 124; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
