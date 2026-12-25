@@ -1,5 +1,11 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-25
+- Sem viral (mediana dos últimos 10 com número = 79 views; teto 3x = 237; máx. 124; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
+- 24/12: de novo NENHUM dos 4 entregues apareceu (4º dia seguido). Saiu 1 vídeo próprio do Lucas às 22:39 ("Esse vídeo é para você afiliado!"), 74 views / 1 save em ~10h: o melhor começo dos vídeos dele. O de 23/12 22:05 subiu 11 → 51 / 1 save; o de 23/12 18:44 ficou em 20; o de 22/12 fechou 70 / 4 saves. Os vídeos dele empatam com os nossos carrosséis em views (mediana ~55-70), com mais saves.
+- Números quase parados: D33 (20/12) 90 → 91. "+" acumulado segue 22 posts com número, mediana 74, máx. 124 (D23).
+- Hoje: 12h D16 estudar os vídeos que já vendem (s2, lista; 67 e 86), 17h D18 IA sem parecer robô (s7_prompts; nunca postado), 19h video_tela jogo de toalhas 8 peças (G2, R$ 49 mil em 7 dias, estimado; casa), 21h D11 prender até o final (s6). criar_variacoes ~4 min.
+
 ## 2026-12-24
 - Sem viral (mediana dos últimos 10 com número = 79,5 views; teto 3x ≈ 239; máx. 124; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
 - 23/12: de novo NENHUM dos 4 entregues apareceu (3º dia seguido). Saíram 2 vídeos próprios do Lucas ("Esse vídeo é para você afiliado..."), às 18:44 e 22:05, com 11 views cada em ~10-14h; o de 22/12 fechou ~36h com 68 views / 4 saves (melhor taxa de saves da conta no mês). Ele parece ter trocado nossos posts pelos vídeos dele desde 21/12.
