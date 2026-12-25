@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D11",
+ "titulo_post": "5 dicas pro seu vídeo de TikTok Shop prender até o final",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733175375504770603.jpg",
+     "assets/produtos/1737811812863608396.jpg",
+     "assets/produtos/1738522680041637396.jpg",
+     "assets/produtos/1733357883285865800.jpg"
+    ],
+    "cor": "#efe6df"
+   },
+   "titulo": "5 dicas pro seu vídeo de TikTok Shop prender até o final!!",
+   "sub": "(quanto mais gente assiste até o fim, mais o vídeo é mostrado)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731355504503457017.jpg"
+   },
+   "titulo": "1) Mostre o produto já no primeiro segundo",
+   "sub": "(ninguém espera a apresentação)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731850466850539168.jpg"
+   },
+   "titulo": "2) Corte as pausas e os \"tá?\" do meio da fala",
+   "sub": "(cada pausa é uma chance de passarem o vídeo)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-25_toalhas/s6.jpg",
+    "brilho": 0.22
+   },
+   "titulo": "3) Grave seguindo dicas de ritmo, ângulo e luz",
+   "sub": "(esse app dá as dicas de gravação de cada vídeo)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731361101987153424.jpg"
+   },
+   "titulo": "4) Troque de cena a cada detalhe novo",
+   "sub": "(um corte pra cada detalhe que você mostra)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737223319057893016.jpg"
+   },
+   "titulo": "5) Guarde um detalhe forte pro meio do vídeo",
+   "sub": "(dá motivo pra assistir até o final)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pro seu vídeo de TikTok Shop prender até o final ⏱️\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
