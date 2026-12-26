@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D34",
+ "titulo_post": "5 dicas pra afiliados testarem ganchos no TikTok Shop",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1731850466850539168.jpg",
+     "assets/produtos/1735206327883695530.jpg",
+     "assets/produtos/1738875808980567835.jpg",
+     "assets/produtos/1731428535156966971.jpg"
+    ],
+    "cor": "#efe6df"
+   },
+   "titulo": "5 dicas pra afiliados testarem ganchos no TikTok Shop!!",
+   "sub": "(sem gravar o vídeo inteiro de novo)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733521897141864119.jpg"
+   },
+   "titulo": "1) Mude só o começo",
+   "sub": "(o resto do vídeo pode ficar igual)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732573219489089229.jpg"
+   },
+   "titulo": "2) Teste um gancho por vez",
+   "sub": "(senão você não sabe o que funcionou)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-26_mangueira/s5.jpg",
+    "brilho": 0.22
+   },
+   "titulo": "3) Parta de um vídeo que já vendeu",
+   "sub": "(esse app cria versões com outro gancho na mesma estrutura)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1738276622966752661.jpg"
+   },
+   "titulo": "4) Dê uns dias pra cada teste",
+   "sub": "(não julgue o vídeo nas primeiras horas)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733384107331323544.jpg"
+   },
+   "titulo": "5) Guarde os que seguraram mais",
+   "sub": "(e use de base nos próximos vídeos)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados testarem ganchos no TikTok Shop 🧪\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
