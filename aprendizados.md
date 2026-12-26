@@ -5,6 +5,7 @@
 - 25/12: de novo NENHUM dos 4 entregues apareceu (5º dia seguido). Saiu mais 1 vídeo próprio do Lucas às 22:54 ("Esse vídeo é para você afiliado"), 21 views em ~6h; o de 24/12 22:39 subiu 74 → 80 / 1 save. Vídeos próprios dele desde 21/12: 59, 73, 20, 51, 80 (mediana 59), mesma faixa dos nossos carrosséis.
 - Números quase parados: D23 (16/12) 124 → 125 (segue o melhor do "+"), D33 (20/12) 91 → 92. "+" acumulado: 22 posts com número, mediana 74, máx. 125.
 - Hoje: 12h D19 primeiro vídeo (s4, V1; 76 na última vez), 17h D21 mostrar o produto (s6), 19h video_tela mangueira 15m pra lavadora de alta pressão (G3, R$ 56 mil em 7 dias, estimado; ferramentas/casa), 21h D34 testar ganchos (s5, V3). Capa do D tirou um produto de clareamento (troquei pelo jogo de panelas). criar_variacoes ~3 min.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (11º dia seguido), depois da rotina principal. Conferência: Drive completo (4 pastas: 6 imagens + Legenda nos carrosséis, video.mp4 + Legenda no vídeo), Zernio sem nada agendado; nada recriado. Corrigido posts_do_dia/2026-12-26.json: a mídia das 12h apontava pra um video.mp4 inexistente (404); agora são os 6 links A_01..A_06 (lembrete das 11:50).
 
 ## 2026-12-25
 - Sem viral (mediana dos últimos 10 com número = 79 views; teto 3x = 237; máx. 124; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
