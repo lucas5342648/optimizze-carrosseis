@@ -1,5 +1,11 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-27
+- Sem viral (mediana dos últimos 10 com número = 79 views; teto 3x = 237; máx. 125; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
+- 26/12: de novo NENHUM dos 4 entregues apareceu (6º dia seguido, desde 21/12). Saiu mais 1 vídeo próprio do Lucas às 22:02 ("Esse vídeo é para você afiliado"), 30 views / 4 shares / 1 save em ~9h. Os anteriores dele: 25/12 21 → 52, 24/12 80 → 82. Vídeos próprios desde 21/12: 59, 73, 20, 51, 82, 52, 30 (mediana 52), abaixo dos nossos carrosséis (mediana 79).
+- Números quase parados: D17 (13/12) 77 → 79, D29 (18/12) 75 → 76; D23 (16/12) segue 125, o topo do "+". "+" acumulado: 22 posts com número, mediana 74, máx. 125.
+- Hoje: repeti os 2 temas de dicas mais fortes do "+" que estavam fora da janela de 10 dias: 12h D23 gravar vários de uma vez (s4, V1; 125 em 16/12), 17h D22 não desistir (s2, lista; 101 e 73); 19h video_tela kit até 5 sutiãs sem aro (G4, R$ 179 mil em 7 dias, estimado; moda íntima), 21h D20 organizar a semana (s5, V3). criar_variacoes ~3 min.
+
 ## 2026-12-26
 - Sem viral (mediana dos últimos 10 com número = 79 views; teto 3x = 237; máx. 125; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
 - 25/12: de novo NENHUM dos 4 entregues apareceu (5º dia seguido). Saiu mais 1 vídeo próprio do Lucas às 22:54 ("Esse vídeo é para você afiliado"), 21 views em ~6h; o de 24/12 22:39 subiu 74 → 80 / 1 save. Vídeos próprios dele desde 21/12: 59, 73, 20, 51, 80 (mediana 59), mesma faixa dos nossos carrosséis.
