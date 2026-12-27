@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D23",
+ "titulo_post": "5 dicas pra afiliados gravarem vários vídeos de uma vez no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1731850466850539168.jpg",
+     "assets/produtos/1738759678595466357.jpg",
+     "assets/produtos/1731782218529670752.jpg",
+     "assets/produtos/1733477055232640372.jpg"
+    ],
+    "cor": "#efe6df"
+   },
+   "titulo": "5 dicas pra afiliados gravarem vários vídeos de uma vez no TikTok Shop!!",
+   "sub": "(pra postar todo dia sem gravar todo dia)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731816169759147086.jpg"
+   },
+   "titulo": "1) Separe um dia só pra gravar",
+   "sub": "(editar e postar ficam pra outro dia)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733175375504770603.jpg"
+   },
+   "titulo": "2) Escreva todas as falas antes",
+   "sub": "(gravar é rápido quando você sabe o que dizer)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-27_sutia/s4.jpg",
+    "brilho": 0.22
+   },
+   "titulo": "3) Tire 3 versões do mesmo vídeo",
+   "sub": "(esse app monta cada versão cena por cena: fala, ação e tom)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735119172593616782.jpg"
+   },
+   "titulo": "4) Troque o cenário ou a roupa",
+   "sub": "(pra um vídeo não ficar igual ao outro)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737223319057893016.jpg"
+   },
+   "titulo": "5) Deixe a semana agendada",
+   "sub": "(grava uma vez, posta todo dia)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados gravarem vários vídeos de uma vez no TikTok Shop 🎥\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
