@@ -1,5 +1,11 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-28
+- Sem viral (mediana dos últimos 10 com número = 80,5 views; teto 3x ≈ 242; máx. 125; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
+- 27/12: VOLTOU a sair um post da rotina, o 1º desde 20/12 (7 dias): o carrossel das 21h (D20 organizar a semana) foi postado às 21:49, 58 views / 1 share / 1 save em ~8h. Não saiu vídeo próprio do Lucas nesse dia; o de 26/12 22:02 fechou 48 views / 4 shares / 2 saves.
+- Números quase parados: D19 (15/12) 76 → 77, D29 (18/12) 76 → 77, D08 (20/12) 83 → 84; D23 (16/12) segue 125, o topo do "+". "+" acumulado: 23 posts com número, mediana 73, máx. 125.
+- Hoje: 12h D25 hábitos de quem posta todo dia (s4, V1; 92 e 100, 2º melhor tema do "+"), 17h D27 gravar em casa (s6; 112 em 06/12), 19h video_tela capa de cobrir carro (G5, R$ 51 mil em 7 dias, estimado; automotivo, nicho novo), 21h D24 por que o vídeo não vendeu (s2, lista). Troquei a foto do aparador corporal (peito nu) do D24 pela mesa de cabeceira. criar_variacoes ~4 min.
+
 ## 2026-12-27
 - Sem viral (mediana dos últimos 10 com número = 79 views; teto 3x = 237; máx. 125; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
 - 26/12: de novo NENHUM dos 4 entregues apareceu (6º dia seguido, desde 21/12). Saiu mais 1 vídeo próprio do Lucas às 22:02 ("Esse vídeo é para você afiliado"), 30 views / 4 shares / 1 save em ~9h. Os anteriores dele: 25/12 21 → 52, 24/12 80 → 82. Vídeos próprios desde 21/12: 59, 73, 20, 51, 82, 52, 30 (mediana 52), abaixo dos nossos carrosséis (mediana 79).
