@@ -5,6 +5,7 @@
 - 28/12: saiu 1 dos 4 pelo "+", o carrossel das 21h (D24 por que o vídeo não vendeu) às 21:06, 26 views / 1 like em ~8h (começo fraco). O D20 de 27/12 subiu 58 → 83 / 1 share / 1 save: 2º dia seguido em que o Lucas posta só o das 21h. Nenhum vídeo próprio dele em 28/12.
 - Números quase parados: D23 (16/12) 125 → 126 (segue o topo do "+"), D19 (15/12) 77 → 78. "+" acumulado: 24 posts com número, mediana 75, máx. 126.
 - Hoje: 12h D28 iniciantes não errarem (s2, lista; 85 na única vez), 17h D29 mais vídeos em menos tempo (s7_prompts; 84 e 77), 19h video_tela ventilador de teto com lâmpada LED (G6, R$ 166 mil em 7 dias, estimado; casa/verão), 21h D30 vídeos que não saem do lugar (s5, V3; 71). Tirei a calça flare (foto de costas, "empina bumbum") do A e pus a lavadora Kärcher. criar_variacoes ~4 min.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (14º dia seguido), depois da rotina principal. Só conferência: Drive completo (4 pastas: 6 imagens + Legenda nos carrosséis, video.mp4 + Legenda no vídeo), 19 links raw no ar, Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-28
 - Sem viral (mediana dos últimos 10 com número = 80,5 views; teto 3x ≈ 242; máx. 125; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
