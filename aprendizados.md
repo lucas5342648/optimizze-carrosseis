@@ -1,5 +1,11 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-29
+- Sem viral (mediana dos últimos 10 com número = 83,5 views; teto 3x ≈ 251; máx. 126; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
+- 28/12: saiu 1 dos 4 pelo "+", o carrossel das 21h (D24 por que o vídeo não vendeu) às 21:06, 26 views / 1 like em ~8h (começo fraco). O D20 de 27/12 subiu 58 → 83 / 1 share / 1 save: 2º dia seguido em que o Lucas posta só o das 21h. Nenhum vídeo próprio dele em 28/12.
+- Números quase parados: D23 (16/12) 125 → 126 (segue o topo do "+"), D19 (15/12) 77 → 78. "+" acumulado: 24 posts com número, mediana 75, máx. 126.
+- Hoje: 12h D28 iniciantes não errarem (s2, lista; 85 na única vez), 17h D29 mais vídeos em menos tempo (s7_prompts; 84 e 77), 19h video_tela ventilador de teto com lâmpada LED (G6, R$ 166 mil em 7 dias, estimado; casa/verão), 21h D30 vídeos que não saem do lugar (s5, V3; 71). Tirei a calça flare (foto de costas, "empina bumbum") do A e pus a lavadora Kärcher. criar_variacoes ~4 min.
+
 ## 2026-12-28
 - Sem viral (mediana dos últimos 10 com número = 80,5 views; teto 3x ≈ 242; máx. 125; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
 - 27/12: VOLTOU a sair um post da rotina, o 1º desde 20/12 (7 dias): o carrossel das 21h (D20 organizar a semana) foi postado às 21:49, 58 views / 1 share / 1 save em ~8h. Não saiu vídeo próprio do Lucas nesse dia; o de 26/12 22:02 fechou 48 views / 4 shares / 2 saves.
