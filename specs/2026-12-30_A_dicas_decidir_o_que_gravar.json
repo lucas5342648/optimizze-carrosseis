@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D32",
+ "titulo_post": "5 dicas pra afiliados decidirem o que gravar hoje no TikTok Shop",
+ "horario": "12:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1733052429249774901.jpg",
+     "assets/produtos/1731495343312504115.jpg",
+     "assets/produtos/1731916563189826698.jpg",
+     "assets/produtos/1731816169759147086.jpg"
+    ],
+    "cor": "#e9ecef"
+   },
+   "titulo": "5 dicas pra afiliados decidirem o que gravar hoje no TikTok Shop!!",
+   "sub": "(sem perder a manhã escolhendo)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733175375504770603.jpg"
+   },
+   "titulo": "1) Olhe o que está vendendo essa semana",
+   "sub": "(não o que vendia mês passado)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733051181573506208.jpg"
+   },
+   "titulo": "2) Escolha um produto que dá pra mostrar em uso",
+   "sub": "(mostrar vale mais que descrever)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-30_travesseiro/s2.jpg",
+    "brilho": 0.22
+   },
+   "titulo": "3) Comece por um vídeo que já vendeu",
+   "sub": "(esse app mostra os que mais vendem)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735119172593616782.jpg"
+   },
+   "titulo": "4) Prefira produto que resolve um problema simples",
+   "sub": "(fica fácil explicar em poucos segundos)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1736146984767358367.jpg"
+   },
+   "titulo": "5) Decida antes de abrir a câmera",
+   "sub": "(escolher na hora trava o dia todo)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados decidirem o que gravar hoje no TikTok Shop 🎬\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}

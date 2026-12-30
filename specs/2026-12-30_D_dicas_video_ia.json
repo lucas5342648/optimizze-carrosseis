@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D08",
+ "titulo_post": "5 dicas pra fazer vídeo com IA pro TikTok Shop",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1731495343312504115.jpg",
+     "assets/produtos/1735119172593616782.jpg",
+     "assets/produtos/1733052429249774901.jpg",
+     "assets/produtos/1733175375504770603.jpg"
+    ],
+    "cor": "#e9ecef"
+   },
+   "titulo": "5 dicas pra fazer vídeo com IA pro TikTok Shop!!",
+   "sub": "(sem precisar gravar nada)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731916563189826698.jpg"
+   },
+   "titulo": "1) Comece de um vídeo que já vendeu, não de uma ideia",
+   "sub": "(a IA copia melhor uma estrutura que já funciona)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732461737167456058.jpg"
+   },
+   "titulo": "2) Divida o vídeo em cenas de 8 segundos",
+   "sub": "(as IAs de vídeo erram menos em cenas curtas)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-30_travesseiro/s7_prompts.jpg",
+    "brilho": 0.22
+   },
+   "titulo": "3) Use um prompt por cena, com fala, ação e cenário",
+   "sub": "(esse app monta o prompt de cada cena pra mim)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731476871908525594.jpg"
+   },
+   "titulo": "4) Anexe a foto real do produto no prompt",
+   "sub": "(senão a IA inventa um produto parecido)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1732887721350890897.jpg"
+   },
+   "titulo": "5) Marque como conteúdo gerado por IA ao postar",
+   "sub": "(o TikTok pede isso em vídeo realista de IA)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra fazer vídeo com IA pro TikTok Shop 🤖\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
