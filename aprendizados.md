@@ -6,6 +6,7 @@
 - O das 21h sobe devagar: D24 (28/12) 26 → 84 / 2 likes e D20 (27/12) 83 → 94 / 1 share / 1 save em ~24h a mais. Hipótese: os carrosséis das 21h ganham a maior parte das views no dia seguinte; julgar o D30 só amanhã.
 - "+" acumulado: 25 posts com número, mediana 77, máx. 126 (D23). Hoje pus o tema mais constante (D08 vídeo com IA, 108/104/84) às 21h, o horário que ele de fato posta.
 - Hoje: 12h D32 decidir o que gravar (s2, lista), 17h D31 perder a vergonha (s4, V1), 19h video_tela travesseiro cervical (G7, R$ 127 mil em 7 dias, estimado; casa/sono), 21h D08 vídeo com IA (s7_prompts). V1/V3 cortadas nas 3 primeiras cenas (as cenas 4-6 do vídeo original falam de "linha de expressão"). criar_variacoes ~3 min.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (15º dia seguido), depois da rotina principal. Só conferência: Drive completo (4 pastas: 6 imagens + Legenda nos carrosséis, video.mp4 + Legenda no vídeo), 19 links raw no ar, Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-29
 - Sem viral (mediana dos últimos 10 com número = 83,5 views; teto 3x ≈ 251; máx. 126; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
