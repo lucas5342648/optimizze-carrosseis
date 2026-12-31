@@ -1,5 +1,11 @@
 # Aprendizados (mais recente no topo)
 
+## 2026-12-31
+- Sem viral (mediana dos últimos 10 com número = 86 views; teto 3x = 258; máx. 126; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
+- 30/12: de novo só saiu o das 21h (D08 vídeo com IA), postado às 20:47 com legenda só de hashtags: 49 views / 1 save em ~12h. 4º dia seguido em que o Lucas posta só o das 21h.
+- Confirmado que o das 21h cresce no dia seguinte: D30 (29/12) 27 → 59 em ~24h a mais; D24 84 → 92; D20 94 → 99 / 1 save. Mesmo assim, todos abaixo de 100: a hipótese do "+" (voltar aos ~420 do app) segue sem sustentação. "+" acumulado: 26 posts com número, mediana 75,5, máx. 126.
+- Hoje: 12h D33 mesmo produto vários vídeos (s4, V1), 17h D04 ganchos (s5, V3), 19h video_tela processador de alimentos Gaabor (G8, R$ 61 mil em 7 dias, estimado; cozinha), 21h D35 NOVO "começar 2027 com tudo" (s2, lista) aproveitando a virada no horário que ele posta. criar_variacoes pronto em ~2 min.
+
 ## 2026-12-30
 - Sem viral (mediana dos últimos 10 com número = 84 views; teto 3x = 252; máx. 126; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
 - 29/12: de novo saiu só o carrossel das 21h (D30 vídeos que não saem do lugar), postado às 21:16 com legenda só de hashtags: 27 views em ~11h, começo fraco como o D24 (26 em ~8h). 3º dia seguido em que o Lucas posta só o das 21h.
