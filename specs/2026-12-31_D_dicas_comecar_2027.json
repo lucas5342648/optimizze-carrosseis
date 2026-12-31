@@ -1,0 +1,70 @@
+{
+ "estilo": "dicas",
+ "tema": "D35",
+ "titulo_post": "5 dicas pra afiliados começarem 2027 com tudo no TikTok Shop",
+ "horario": "21:00",
+ "slides": [
+  {
+   "fundo": {
+    "tipo": "grade",
+    "imgs": [
+     "assets/produtos/1732621882619430497.jpg",
+     "assets/produtos/1736146984767358367.jpg",
+     "assets/produtos/1731600330795615507.jpg",
+     "assets/produtos/1731816169759147086.jpg"
+    ],
+    "cor": "#e9ecef"
+   },
+   "titulo": "5 dicas pra afiliados começarem 2027 com tudo no TikTok Shop!!",
+   "sub": "(salva pra começar amanhã)",
+   "y": 0.45
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1733553731361932852.jpg"
+   },
+   "titulo": "1) Escolha um nicho e fique nele por um mês",
+   "sub": "(assim você aprende o que o seu público compra)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1737039657066202527.jpg"
+   },
+   "titulo": "2) Defina quantos vídeos vai postar por semana",
+   "sub": "(uma meta pequena que dá pra cumprir)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "print",
+    "img": "assets/prints/2026-12-31_processador/s2.jpg",
+    "brilho": 0.22
+   },
+   "titulo": "3) Comece a semana olhando o que já está vendendo",
+   "sub": "(esse app mostra os vídeos que mais vendem agora)",
+   "y": 0.3
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1731916563189826698.jpg"
+   },
+   "titulo": "4) Anote os números de cada vídeo",
+   "sub": "(views, cliques e vendas numa planilha simples)",
+   "y": 0.27
+  },
+  {
+   "fundo": {
+    "tipo": "produto",
+    "img": "assets/produtos/1735119172593616782.jpg"
+   },
+   "titulo": "5) Repita o que funcionou antes de inventar",
+   "sub": "(o que deu certo uma vez tende a dar de novo)",
+   "y": 0.27
+  }
+ ],
+ "legenda": "5 dicas pra afiliados começarem 2027 com tudo no TikTok Shop 🎆\n\n#tiktokshop #tiktokshopbr #afiliados #afiliadosiniciantes #ia"
+}
