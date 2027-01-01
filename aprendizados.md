@@ -5,6 +5,7 @@
 - 31/12: de novo só saiu o das 21h (D35 começar 2027), postado mais cedo (20:15, véspera de Ano-Novo) com legenda só de hashtags: 54 views / 0 saves em ~12h. 5º dia seguido em que o Lucas posta só o das 21h.
 - O das 21h segue crescendo no dia seguinte: D08 (30/12) 49 → 74 / 3 saves (melhor taxa de saves dos carrosséis recentes); D24 92 → 97; D30 fechou em 59. "+" acumulado: 27 posts com número, mediana 74, máx. 126 (D23).
 - Hoje: 12h D05 gravar sem aparecer (s4, V1), 17h D10 sem cara de anúncio (s6), 19h video_tela mochila térmica 23L (G9, R$ 42 mil em 7 dias, estimado; verão/praia, nicho novo), 21h D01 quem está começando (s2, lista; subtítulo "em 2027"). V1/V3 cortadas nas 3 primeiras cenas (a cena 7 fala de preço pela metade). criar_variacoes ~4 min.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (17º dia seguido), depois da rotina principal. Só conferência: Drive completo (4 pastas: 6 imagens + Legenda nos carrosséis, video.mp4 + Legenda no vídeo), 19 links raw no ar, Zernio sem nada agendado; nada recriado.
 
 ## 2026-12-31
 - Sem viral (mediana dos últimos 10 com número = 86 views; teto 3x = 258; máx. 126; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
