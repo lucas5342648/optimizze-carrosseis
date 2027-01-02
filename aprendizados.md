@@ -5,6 +5,7 @@
 - 01/01: de novo só saiu o das 21h (D01 quem está começando), postado às 23:35 com legenda só de hashtags: 43 views / 1 like em ~8h. 6º dia seguido em que o Lucas posta só o das 21h.
 - O das 21h dobra no dia seguinte: D35 (31/12) 54 → 99 / 3 saves; D24 (28/12) 97 → 105; D08 (30/12) 74 → 81 / 3 saves; D23 (16/12) 126 → 128, segue o topo do "+". "+" acumulado: 28 posts com número, mediana 78, máx. 128. Hipótese: o "+" não voltou aos ~420 do app, mas os carrosséis das 21h fecham perto de 100 quando ganham o 2º dia.
 - Hoje: 12h D12 escrever a fala (s5, V3), 17h D03 escolher produto (s2, lista), 19h video_tela parafusadeira/furadeira de impacto Tirithe (G10, R$ 57 mil em 7 dias, estimado; ferramentas), 21h D02 vários vídeos por dia (s4, V1; 113 na 1ª vez). V1/V3 cortadas nas 3 primeiras cenas (a cena 7 compara preço com loja). Troquei a boneca reborn do slide "promessa milagrosa" pelo painel ripado. criar_variacoes ~3 min.
+- 08:46: a tarefa antiga "Carrosséis diários Optimizze" disparou de novo (18º dia seguido), depois da rotina principal. Só conferência: Drive completo (4 pastas: 6 imagens + Legenda nos carrosséis, video.mp4 + Legenda no vídeo), 19 links raw no ar, Zernio sem nada agendado; nada recriado.
 
 ## 2027-01-01
 - Sem viral (mediana dos últimos 10 com número = 81 views; teto 3x = 243; máx. 126; nenhum perto de 2.000). Segue 5 dicas + video_tela, entregue no Drive (ainda sem resposta do Lucas registrada sobre o resultado do teste).
